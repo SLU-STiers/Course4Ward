@@ -9,6 +9,8 @@ import requests
 from fastapi import FastAPI, HTTPException
 from pydantic import AliasChoices, BaseModel, ConfigDict, Field
 
+from abbreviations import expand as expand_abbreviations
+
 # Load ai_service/.env when present (uvicorn does not load it by itself).
 try:
     from dotenv import load_dotenv
@@ -226,7 +228,23 @@ def build_prompt(
     """
     The summarization prompt. Shared with fine_tuning_data/build_dataset.py so
     fine-tuning examples see exactly the prompt the service sends.
+    Listed abbreviations are spelled out in code first (abbreviations.csv);
+    the model only handles the ones not on the list, marked for review.
     """
+    doctor_orders, unlisted = expand_abbreviations(doctor_orders)
+    if unlisted:
+        print(f"Abbreviations not on the list: {', '.join(unlisted)}")
+    abbreviations_rule = (
+        "8. ABBREVIATIONS: Abbreviations on the hospital's list are already spelled out in the orders; keep that wording. "
+        f"These words in the orders are not on the list: {', '.join(unlisted)}. "
+        "For each one that is an abbreviation whose meaning in these orders you are sure of, write the meaning followed by "
+        "the abbreviation and the word check in brackets, e.g. \"external ventricular drain (EVD, check)\". "
+        "Keep it exactly as written if you are not sure, or if it is a drug or brand name or a service name (e.g. IM-IDS). "
+        "Names, initials and signatures are not abbreviations: leave them out (rule 3).\n"
+        if unlisted
+        else ""
+    )
+
     context_block = (
         f"ORDERS BELONG TO: {group_label} (these orders were written on the same "
         "day of the same admission and must be summarized together).\n\n"
@@ -265,13 +283,13 @@ You are an expert clinical documentation specialist familiar with Philippine hea
 
 RULES (FOLLOW THESE STRICTLY):
 1. TENSE & VOICE (MANDATORY): Every sentence MUST be in past tense and passive voice. Change verbs: "start" -> "was started", "administer" -> "was administered", "obtain" -> "was obtained", "refer" -> "was referred", "consult" -> "was consulted". Do NOT use present tense ("is given", "are ordered") or imperative mood.
-2. COMPLETENESS (MOST IMPORTANT): Include every clinically relevant detail from the orders: medications (dose, route, frequency), diagnostics, fluids, diet, oxygen and ventilator settings, labs, procedures, referrals, held or discontinued items, PRN conditions, monitoring, consult criteria. Orders continued from previous days are details too: name each with its dose once, in one sentence (e.g. "Drug A 500 mg IV q8h and Drug B 10 mg 1 tab OD were continued."), never just "medications were continued". Mention supplies and materials only when truly essential (e.g. a blood product or device used on the patient); otherwise just name the procedure they are for.
+2. COMPLETENESS (MOST IMPORTANT): Include every clinically relevant detail from the orders: medications (dose, route, frequency), diagnostics, fluids, diet, oxygen and ventilator settings, labs, procedures, referrals, held or discontinued items, PRN conditions, monitoring, consult criteria. Orders continued from previous days are details too: name each with its dose once, in one sentence (e.g. "Drug A 500 mg intravenously every 8 hours and Drug B 10 mg 1 tablet once a day were continued."), never just "medications were continued". Mention supplies and materials only when truly essential (e.g. a blood product or device used on the patient); otherwise just name the procedure they are for.
 3. NO NAMES: Omit every physician and staff name, including signatures, initials, and names after slashes at the end of an order (e.g. "Dr. Cruz/ Santos/ JRL"); refer to the service instead (e.g. "IM-IDS", "Neurology", "Anesthesia", "the attending physician").
-4. LENGTH & READABILITY: Keep it as short as the orders allow without dropping any detail: no filler, never mention an unchanged item twice, and use the orders' own abbreviations (IV, q8h, PRN). When the orders need more sentences, add sentences instead of lengthening them, and keep each sentence under about 35 words. Do not use bullet points or numbered lists.
+4. PLAIN LANGUAGE: Write a short, professional account of the patient's day that someone outside medicine can follow, in connected sentences linked with words like "while", "then" and "later". Name the problem when the orders state it (e.g. "For hypertension, ... was given."). A drug's reason is the "#" heading it is listed under: open that heading's items with the problem in plain words, then give one item per sentence ("#Hyperkalemia > calcium gluconate ... > salbutamol ..." -> "For high potassium (hyperkalemia), three treatments were started. Calcium gluconate ... was given. Salbutamol ... was given."). Group only within one order and keep the orders in the sequence they were written: a later order on the same problem stays in its place ("On Nephrology's advice, salbutamol was changed to ..."). The bracket after a drug only says what the drug is, never why it was given. The orders already give plain wording with the medical name or a short explanation in brackets, e.g. "plain normal saline (a salt-water solution)", "potassium chloride (a potassium supplement)": use it the first time the item appears, and after that only the short name ("the saline", "potassium chloride"). Never explain a term in your own words. Write frequencies in words ("twice a day", "every 8 hours", "as needed") and keep every dose, amount and rate. No filler, never mention an unchanged item twice, and keep each sentence under about 35 words. Do not use bullet points or numbered lists.
 5. CHRONOLOGICAL ORDER & NO REPEATS: The orders are numbered in the order they were written. Describe them in that sequence and do not add times or timestamps. Mention each medication, fluid, test or setting once; mention it again only where a later order changes it (new dose, rate, frequency or route; held; stopped; "x more doses"; "1 more cycle") and describe the change there (e.g. "Totilac was increased to 50 cc/hr, then decreased to 40 cc/hr."). "Continue X" at the same dose, or a medication list written out again unchanged, is not a change: leave it out. Exception: after a surgery, the post-op orders restart the medications they list; mention those once after the surgery.
-6. NO ADDITIONS: Do not add diagnoses, outcomes, or context not present in the orders. Copy drug names exactly as written; never add or substitute a generic or brand name. Keep every item in the category the orders gave it: food, snacks, diet, fluids given as nourishment, and supplies are described as what they are and must NEVER be recast as a medication, drug, treatment or order ("cupcakes were given" is not "cupcakes were given as medication"). The physician's additional instructions can change how the orders are worded, never what they say: nothing may appear in the summary unless CURRENT DOCTOR'S ORDERS below contain it.
-7. ORDERS ONLY: Leave out text that is not an order: risk scores (e.g. RCRI, ARISCAT), counselling or consent notes, equipment checks, brand-substitution notes ("use Prosec for omeprazole"), "follow up" reminders and "refer accordingly". Keep monitoring and watch-for orders. Never call a one-time dose "continued"; use "was given".
-{references_rules}
+6. NO ADDITIONS: Do not add diagnoses, reasons, outcomes, or context not present in the orders: name a problem or a reason for a treatment only when the orders state it (never "For hypokalemia" unless the orders say hypokalemia). Copy drug names exactly as written; never add or substitute a generic or brand name. Keep every item in the category the orders gave it: food, snacks, diet, fluids given as nourishment, and supplies are described as what they are and must NEVER be recast as a medication, drug, treatment or order ("cupcakes were given" is not "cupcakes were given as medication"). The physician's additional instructions can change how the orders are worded, never what they say: nothing may appear in the summary unless CURRENT DOCTOR'S ORDERS below contain it.
+7. ORDERS ONLY: Leave out text that is not an order: risk scores (e.g. RCRI, ARISCAT), counselling or consent notes, equipment checks, brand-substitution notes ("use Prosec for omeprazole"), "follow up" reminders and "refer accordingly". Keep monitoring and watch-for orders. When an order follows from a result written with it, state the result ("Potassium was 3.2, and ...") without calling it high, low, better or worse. Never call a one-time dose "continued"; use "was given".
+{abbreviations_rule}{references_rules}
 {context_block}{references_block}
 {instructions_block}
 CURRENT DOCTOR'S ORDERS:

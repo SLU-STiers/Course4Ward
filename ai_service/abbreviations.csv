@@ -1,0 +1,420 @@
+term,meaning,plain,plain_source,chv_score,pattern,status
+IM-Nephrology,Nephrology,Nephrology (kidney specialists),CHV,,(?<![A-Za-z0-9/])IM-(?:Nephrology|RENAL|Nephro)(?![A-Za-z0-9/]),ai_checked
+IM-Cardiology,Cardiology,Cardiology (heart specialists),CHV,,(?<![A-Za-z0-9/])IM-(?:Cardiology|Cardio)(?![A-Za-z0-9/]),ai_checked
+IM-Pulmonology,Pulmonology,Pulmonology (lung specialists),written,,(?<![A-Za-z0-9/])IM-Pulmo(?:nology)?(?![A-Za-z0-9/]),ai_checked
+IM-Gastroenterology,Gastroenterology,Gastroenterology (stomach and liver specialists),written,,(?<![A-Za-z0-9/])IM-(?:Gastroenterology|Gastro|GI)(?![A-Za-z0-9/]),ai_checked
+IM-IDS,Infectious Diseases,Infectious Diseases (infection specialists),written,,(?<![A-Za-z0-9/])IM-IDS(?![A-Za-z0-9/]),ai_checked
+IM-ONCO,Oncology,Oncology (cancer specialists),CHV-UMLS,,(?<![A-Za-z0-9/])IM-(?:ONCO|Onco|Oncology)(?![A-Za-z0-9/]),ai_checked
+IM-Endo,Endocrinology,Endocrinology (diabetes and hormone specialists),written,,(?<![A-Za-z0-9/])IM-Endo(?:crinology)?(?![A-Za-z0-9/]),ai_checked
+ENT,"ear, nose and throat","ear, nose and throat (ENT)",written,,,ai_checked
+SKVO,slow keep-vein-open rate,a slow rate just to keep the vein open,written,,,ai_checked
+SpO2,oxygen saturation,blood oxygen level (SpO2),written,,,ai_checked
+RR,respiratory rate,breathing rate (RR),CHV-UMLS,,,ai_checked
+MAP,mean arterial pressure,average blood pressure (mean arterial pressure),written,,(?<![A-Za-z0-9/])MAP(?= \d),ai_checked
+mkm,micrograms per kilogram per minute,micrograms per kilogram per minute,written,,,ai_checked
+I:E,inspiratory to expiratory ratio,breath-in to breath-out ratio (I:E),written,,(?<![A-Za-z0-9/])I:E(?![A-Za-z/]),ai_checked
+IPAP,inspiratory positive airway pressure,breath-in pressure (IPAP),written,,,ai_checked
+EPAP,expiratory positive airway pressure,breath-out pressure (EPAP),written,,,ai_checked
+BiPAP,bilevel positive airway pressure,BiPAP (breathing support through a mask),written,,,ai_checked
+PAP,positive airway pressure,"positive airway pressure (PAP, breathing support through a mask)",written,,,ai_checked
+HFNT,high-flow nasal therapy,high-flow oxygen through the nose (HFNT),written,,,ai_checked
+HP,hemoperfusion,"hemoperfusion (HP, a blood-cleaning treatment)",written,,,ai_checked
+iCa,ionized calcium,ionized calcium (iCa),written,,,ai_checked
+Ca (in a list),calcium,calcium,CHV,,"(?:(?<=and )|(?<=, ))Ca(?![A-Za-z0-9])",ai_checked
+ALP,alkaline phosphatase,"alkaline phosphatase (ALP, a liver blood test)",written,,(?<![A-Za-z0-9/])(?:ALP|[Aa]lk phos)(?![A-Za-z0-9/]),ai_checked
+LDH,lactate dehydrogenase,LDH (a blood test for tissue damage),written,,,ai_checked
+HsTrop I,high-sensitivity troponin I,high-sensitivity troponin I (a heart damage blood test),written,,(?<![A-Za-z0-9/])[Hh]s-?[Tt]rop(?:onin)? ?I(?![A-Za-z0-9/]),ai_checked
+CK-MB,creatine kinase-MB,CK-MB (a heart damage blood test),written,,,ai_checked
+NT-proBNP,N-terminal pro-B-type natriuretic peptide,NT-proBNP (a blood test for heart strain),written,,,ai_checked
+CEA,carcinoembryonic antigen,CEA (a tumor marker),written,,,ai_checked
+CA 19-9,cancer antigen 19-9,CA19-9 (a tumor marker),written,,(?<![A-Za-z0-9/])CA ?19-9(?![A-Za-z0-9/]),ai_checked
+fungal CS,fungal culture,culture,written,,(?<=fungal )CS(?![A-Za-z0-9/]),ai_checked
+CSF,cerebrospinal fluid,"spinal fluid (cerebrospinal fluid, CSF)",CHV-UMLS,,,ai_checked
+EEG,electroencephalogram,brain wave test (EEG),CHV-UMLS,,,ai_checked
+MRS,magnetic resonance spectroscopy,"MR spectroscopy (MRS, a special MRI scan)",written,,,ai_checked
+PET,positron emission tomography,PET (a scan that shows active disease such as cancer),written,,,ai_checked
+GUSS,Gugging Swallowing Screen,swallowing test (Gugging Swallowing Screen),written,,,ai_checked
+DS (study),Doppler study,Doppler study (an ultrasound of blood flow),written,,(?<=with )DS(?![A-Za-z0-9/]),ai_checked
+CDS,carotid Doppler study,carotid Doppler study (an ultrasound of the neck arteries),written,,,ai_checked
+PT (therapy),physical therapy,physical therapy (PT),CHV,,(?:(?<=early )|(?<=Bedside )|(?<=bedside ))PT(?![A-Za-z0-9/])|(?<![A-Za-z0-9/])PT(?= (?:was started|with passive|sessions?|exercises?)\b),ai_checked
+TECAR,capacitive-resistive electric transfer therapy,TECAR (a heat therapy for muscles),written,,,ai_checked
+TMJ,temporomandibular joint,jaw joint (temporomandibular joint),CHV-UMLS,,,ai_checked
+VP shunt,ventriculoperitoneal shunt,VP shunt (a tube draining fluid from the brain to the belly),written,,(?<![A-Za-z0-9/])VP shunt(?![A-Za-z0-9/]),ai_checked
+EVD,external ventricular drain,"external ventricular drain (EVD, a tube draining fluid from the brain)",written,,,ai_checked
+NSAIDs,nonsteroidal anti-inflammatory drugs,anti-inflammatory pain medicines (NSAIDs),written,,(?<![A-Za-z0-9/])NSAIDs?(?![A-Za-z0-9/]),ai_checked
+ACE inhibitors/ARBs,angiotensin-converting enzyme inhibitors / angiotensin receptor blockers,certain blood pressure medicines (ACE inhibitors/ARBs),written,,(?<![A-Za-z0-9/])ACE inhibitors/ARBs(?![A-Za-z0-9/]),ai_checked
+NaHCO3,sodium bicarbonate,"sodium bicarbonate (NaHCO3, a medicine that corrects acid in the blood)",written,,(?<![A-Za-z0-9/])NaHCO3(?![A-Za-z0-9/]),ai_checked
+FeSO4,ferrous sulfate,ferrous sulfate (an iron supplement),written,,,ai_checked
+UDCA,ursodeoxycholic acid,"ursodeoxycholic acid (UDCA, a liver and bile medicine)",written,,,ai_checked
+TMZ,trimetazidine,trimetazidine (a heart medicine for chest pain),written,,,ai_checked
+PPA,phenylpropanolamine,phenylpropanolamine (a decongestant),written,,,ai_checked
+HNBB,hyoscine N-butylbromide,"hyoscine (HNBB, an anti-cramping medicine)",written,,,ai_checked
+EPA-DHA,eicosapentaenoic acid-docosahexaenoic acid,fish oil (EPA-DHA),written,,,ai_checked
+GI solution,glucose-insulin solution,glucose-insulin solution,written,,(?<![A-Za-z0-9/])GI(?= solution),ai_checked
+ORS,oral rehydration salts,oral rehydration salts (a drink that replaces lost fluids),written,,,ai_checked
+BRAT,"bananas, rice, applesauce and toast","BRAT (bananas, rice, apple and toast)",written,,,ai_checked
+DAT,diet as tolerated,diet as tolerated,written,,(?<![A-Za-z0-9/])DAT(?: diet)?(?![A-Za-z0-9/]),ai_checked
+PO,by mouth,by mouth,CHV-UMLS,,,ai_checked
+MWF,"Monday, Wednesday and Friday","on Mondays, Wednesdays and Fridays",written,,,ai_checked
+TB,tuberculosis,tuberculosis (TB),CHV,,,ai_checked
+HRZE,"isoniazid, rifampicin, pyrazinamide, ethambutol",anti-tuberculosis medicines (HRZE),written,,,ai_checked
+AFB,acid-fast bacilli,AFB (a tuberculosis test),written,,,ai_checked
+V-SIMV,,,,,,ai_checked
+VSIMV,,,,,,ai_checked
+PRVC-SIMV,,,,,,ai_checked
+HA,,,,,,ai_checked
+MERSA,,,,,,ai_checked
+NDCH,,,,,,ai_checked
+BioFire,,,,,,ai_checked
+GETA,,,,,,ai_checked
+AUFMC,,,,,,ai_checked
+DSWD,,,,,,ai_checked
+D5 0.45 NaCl,5% dextrose in 0.45% sodium chloride,D5 0.45 sodium chloride (a sugar and half-strength salt solution),written,,(?<![A-Za-z0-9/])D5 ?0\.45 ?NaCl(?![A-Za-z0-9/]),ai_checked
+D5LRS,5% dextrose in lactated Ringer's solution,D5 lactated Ringer's solution (a sugar and balanced salt solution),written,,,ai_checked
+D5NSS,5% dextrose in normal saline solution,D5 normal saline (a sugar and salt-water solution),written,,,ai_checked
+u/kg/hr,units per kilogram per hour,units per kilogram per hour,written,,(?<![A-Za-z0-9/])u(?:nits?)?/kg/h(?:r|our)?(?![A-Za-z0-9/]),ai_checked
+q<N> minutes,every \1 minutes,every \1 minutes,written,,(?<![A-Za-z0-9])[qQ]\s?(\d+)\s*(?:minutes|mins|min)\b,ai_checked
+q1h,every hour,every hour,CHV-UMLS,,(?<![A-Za-z0-9])[qQ]\s?1\s*(?:[hH](?:ours|rs|r)?)?(?![A-Za-z0-9])(?!\s*(?:min|mins|minutes|days?|weeks?)\b),ai_checked
+q<N>h,every \1\2 hours,every \1\2 hours,written,,(?<![A-Za-z0-9])[qQ]\s?(\d+)\s*(?:[hH](?:ours|rs|r)?|hours|hrs)(?![A-Za-z0-9])|(?<![A-Za-z0-9])[qQ]\s?([2-9]|12|24)(?![A-Za-z0-9])(?!\s*(?:min|mins|minutes|days?|weeks?)\b),ai_checked
+PT/PTT,prothrombin time and partial thromboplastin time,blood clotting tests (prothrombin time and partial thromboplastin time),written,,,ai_checked
+PTPA,prothrombin time,blood clotting test (prothrombin time),CHV,,(?<![A-Za-z0-9/])PT/?PA(?![A-Za-z0-9/]),ai_checked
+CXR PA,chest x-ray (posteroanterior view),chest x-ray (back-to-front view),CHV-UMLS,,,ai_checked
+CXR,chest x-ray,chest x-ray,CHV-UMLS,,,ai_checked
+APs,attending physicians,attending doctors,written,,,ai_checked
+DM diet,diabetic diet,diabetic diet,CHV,,,ai_checked
+DM,diabetes mellitus,diabetes (diabetes mellitus),CHV-UMLS,,,ai_checked
+T2DM,type 2 diabetes mellitus,type 2 diabetes,CHV-UMLS,,,ai_checked
+DKA,diabetic ketoacidosis,diabetic ketoacidosis (a serious complication of diabetes),CHV,,,ai_checked
+PD,Parkinson's disease,,,,,rejected
+AKI,acute kidney injury,sudden kidney injury (acute kidney injury),written,,,ai_checked
+CKD,chronic kidney disease,long-term kidney disease (chronic kidney disease),written,,,ai_checked
+UGIB,upper gastrointestinal bleeding,bleeding in the upper digestive tract (upper gastrointestinal bleeding),written,,,ai_checked
+BPUD,bleeding peptic ulcer disease,a bleeding stomach ulcer (bleeding peptic ulcer disease),written,,,ai_checked
+HCVD,hypertensive cardiovascular disease,heart disease caused by high blood pressure (hypertensive cardiovascular disease),written,,,ai_checked
+CAD,coronary artery disease,coronary heart disease (coronary artery disease),CHV-UMLS,,,ai_checked
+CAP-MR,"community-acquired pneumonia, moderate risk","pneumonia caught outside the hospital, moderate risk (community-acquired pneumonia)",written,,,ai_checked
+ODHS,once a day at bedtime,once a day at bedtime,written,,(?<![A-Za-z0-9/])(?:ODHS|odhs)(?![A-Za-z0-9/]),ai_checked
+OD,once a day,once a day,written,,,ai_checked
+BID,twice a day,twice a day,CHV,,,ai_checked
+TID,three times a day,three times a day,written,,,ai_checked
+QID,four times a day,four times a day,written,,,ai_checked
+PRN,as needed,as needed,written,,,ai_checked
+SC,subcutaneously,as an injection under the skin,written,,(?<![A-Za-z0-9/])(?:SC|sc)(?![A-Za-z0-9/]),ai_checked
+IV (before a noun),intravenous,intravenous,CHV,,(?<![A-Za-z0-9/])IV(?=\s+(?:contrast|antibiotics?|fluids?|access|line|lines|meds|medications|drips?|infusion|push|cannula)\b),ai_checked
+IV,intravenously,through a vein,CHV-UMLS,,(?<!Stage )(?<!STAGE )(?<!stage )(?<!FC )(?<!Class )(?<![A-Za-z0-9/])IV(?![A-Za-z0-9/]),ai_checked
+IVF,intravenous fluid,intravenous (IV) fluid,CHV-UMLS,,,ai_checked
+PNSS,plain normal saline solution,plain normal saline (a salt-water solution),written,,(?<![A-Za-z0-9/])PNSS(?![A-Za-z/]),ai_checked
+PLRS,plain lactated Ringer's solution,plain lactated Ringer's solution (a balanced salt solution),written,,(?<![A-Za-z0-9/])PLRS(?![A-Za-z/]),ai_checked
+KVO,keep-vein-open rate,a slow rate just to keep the vein open,written,,,ai_checked
+KCl,potassium chloride,potassium chloride (a potassium supplement),CHV,,,ai_checked
+NAC,N-acetylcysteine,N-acetylcysteine (an antioxidant medicine that also thins mucus),CHV,,,ai_checked
+D5050,50% dextrose,50% dextrose (a concentrated sugar solution),written,,(?<![A-Za-z0-9/])D50/?50(?![A-Za-z0-9/]),ai_checked
+NaCl,sodium chloride,sodium chloride (salt),CHV-UMLS,,(?<![A-Za-z/])NaCl(?![A-Za-z0-9/]),ai_checked
+RI,regular insulin,regular insulin,CHV,,,ai_checked
+CBC,complete blood count,complete blood count (a routine blood test),CHV-UMLS,,,ai_checked
+CBG,capillary blood glucose,finger-prick blood sugar (capillary blood glucose),CHV-UMLS,,,ai_checked
+ABG,arterial blood gas,arterial blood gas (a blood test of oxygen and acid levels),CHV-UMLS,,,ai_checked
+FBS,fasting blood sugar,fasting blood sugar,CHV-UMLS,,,ai_checked
+BUA,blood uric acid,blood uric acid,CHV,,,ai_checked
+BUN,blood urea nitrogen,blood urea nitrogen (a kidney function test),CHV,,,ai_checked
+Crea,creatinine,creatinine (a kidney function test),CHV,,,ai_checked
+AST,aspartate aminotransferase,liver enzyme test (aspartate transaminase),CHV-UMLS,,,ai_checked
+ALT,alanine aminotransferase,liver enzyme test (alanine transaminase),CHV-UMLS,,,ai_checked
+HbA1c,glycated hemoglobin (HbA1c),long-term blood sugar average (HbA1c),written,,,ai_checked
+GSCS,Gram stain and culture,Gram stain and culture (a test for germs),written,,(?<![A-Za-z0-9/])GS/?CS(?![A-Za-z0-9/]),ai_checked
+CS,culture and sensitivity,culture and sensitivity (a test for germs and the antibiotics that work on them),written,,(?:(?<=Blood )|(?<=blood )|(?<=Sputum )|(?<=sputum )|(?<=Urine )|(?<=urine )|(?<=ETA )|(?<=Intraop )|(?<=intraop )|(?<=Wound )|(?<=wound )|(?<=Tip )|(?<=tip )|(?<=Fluid )|(?<=fluid )|(?<=Tissue )|(?<=tissue ))CS(?![A-Za-z0-9/]),ai_checked
+Na,sodium,sodium,CHV,,,ai_checked
+K,potassium,potassium,CHV,,"(?<![Vv]itamin )(?:(?<![A-Za-z0-9/])K(?=\s*[,\d]|\s+(?:after|every|in|were|was|level|levels)\b|\s*$)|(?<=serum )K(?![A-Za-z0-9])|(?<=and )K(?![A-Za-z0-9]))",ai_checked
+Cl,chloride,chloride,written,,,ai_checked
+Mg,magnesium,magnesium,CHV,,,ai_checked
+NPO,nothing by mouth,nothing by mouth,written,,,ai_checked
+CBR,complete bed rest,complete bed rest,written,,,ai_checked
+BRPs,bathroom privileges,bathroom privileges (allowed to use the bathroom),written,,,ai_checked
+BM,bowel movement,bowel movement,written,,,ai_checked
+BP,blood pressure,blood pressure,CHV,,,ai_checked
+PEG,percutaneous endoscopic gastrostomy,feeding tube through the belly into the stomach (percutaneous endoscopic gastrostomy),written,,(?<![A-Za-z0-9/])PEG(?=\s+(?:insertion|tube)),ai_checked
+ICU,intensive care unit,intensive care unit,CHV,,,ai_checked
+OPD,outpatient department,outpatient clinic,written,,,ai_checked
+pRBC,packed red blood cells,packed red blood cells,written,,,ai_checked
+CPT,chest physiotherapy,chest physiotherapy (chest clapping to loosen mucus),CHV-UMLS,,,ai_checked
+MVS,monitor vital signs,check vital signs,written,,,ai_checked
+TF,to follow,to follow,written,,,ai_checked
+t/c,to consider,to consider,written,,\bt/c\b,ai_checked
+s/p,status post,after,CHV-UMLS,,\bs/p\b,ai_checked
+O2 sat,oxygen saturation,oxygen level in the blood (oxygen saturation),CHV-UMLS,,,ai_checked
+O2,oxygen,oxygen,CHV,,,ai_checked
+LPM,liters per minute,liters per minute,written,,,ai_checked
+NC,nasal cannula,nasal cannula (oxygen tube in the nose),CHV,,,ai_checked
+neb (dose),nebule,nebule,written,,(?<=\d )neb(?![A-Za-z]),ai_checked
+neb,nebulization,nebulization (medicine breathed in as a mist),written,,,ai_checked
+tab,tablet,tablet,CHV-UMLS,,(?<![A-Za-z/])tab(?![A-Za-z]),ai_checked
+u,units,units,CHV,,(?<=\d)\s?u(?![A-Za-z]),ai_checked
+cc/hr,cc per hour,cc per hour,written,,(?<=\d)\s?cc?/hr,ai_checked
+KCL,potassium chloride,potassium chloride (a potassium supplement),CHV,,,ai_checked
+S/P,status post,after,CHV-UMLS,,,ai_checked
+PRBC,packed red blood cells,packed red blood cells,written,,,ai_checked
+NSS,normal saline solution,normal saline (a salt-water solution),written,,,ai_checked
+ABGs,arterial blood gases,arterial blood gases (blood tests of oxygen and acid levels),CHV-UMLS,,,ai_checked
+SPO2,oxygen saturation,oxygen level in the blood (oxygen saturation),CHV-UMLS,,,ai_checked
+SGPT,alanine aminotransferase (SGPT),"liver enzyme test (alanine transaminase, SGPT)",CHV-UMLS,,,ai_checked
+WOF,watch out for,watch out for,written,,,ai_checked
+RTC,around the clock,around the clock,written,,,ai_checked
+ROD,resident on duty,resident doctor on duty,written,,,ai_checked
+MROD,medicine resident on duty,medicine resident doctor on duty,written,,,ai_checked
+SROD,surgery resident on duty,surgery resident doctor on duty,written,,,ai_checked
+MICU,medical intensive care unit,medical intensive care unit,CHV,,,ai_checked
+NGT,nasogastric tube,tube through the nose into the stomach (nasogastric tube),CHV,,,ai_checked
+IJ,internal jugular,internal jugular (neck vein),written,,,ai_checked
+BT,blood transfusion,blood transfusion,CHV,,,ai_checked
+HD,hemodialysis,hemodialysis (kidney dialysis),CHV,,,ai_checked
+TPN,total parenteral nutrition,total parenteral nutrition (nutrition given through a vein),CHV-UMLS,,,ai_checked
+NSTEMI,non-ST-elevation myocardial infarction,a type of heart attack (non-ST-elevation myocardial infarction),CHV-UMLS,,,ai_checked
+ACS,acute coronary syndrome,acute coronary syndrome (reduced blood flow to the heart),CHV,,,ai_checked
+MI,myocardial infarction,heart attack (myocardial infarction),CHV-UMLS,,,ai_checked
+COPD,chronic obstructive pulmonary disease,chronic obstructive pulmonary disease (a long-term lung disease),CHV-UMLS,,,ai_checked
+FiO2,fraction of inspired oxygen (FiO2),oxygen concentration (FiO2),written,,,ai_checked
+PEEP,positive end-expiratory pressure (PEEP),end-of-breath pressure (PEEP),written,,,ai_checked
+TV,tidal volume,tidal volume (breath size),CHV,,,ai_checked
+BUR,backup rate,backup breathing rate,written,,,ai_checked
+PS,pressure support,pressure support,CHV,,,ai_checked
+UF,ultrafiltration,ultrafiltration (fluid removal),CHV,,,ai_checked
+BFR,blood flow rate,blood flow rate,written,,,ai_checked
+DFR,dialysate flow rate,dialysis fluid flow rate,written,,,ai_checked
+SBP,systolic blood pressure,systolic (upper) blood pressure,CHV,,,ai_checked
+HR,heart rate,heart rate,CHV,,,ai_checked
+CVP,central venous pressure,central venous pressure,CHV,,,ai_checked
+JP,Jackson-Pratt,Jackson-Pratt (surgical drain),written,,,ai_checked
+CIN,contrast-induced nephropathy,contrast-induced nephropathy (kidney injury from contrast dye),written,,,ai_checked
+D5W,5% dextrose in water,5% dextrose in water (sugar water),written,,,ai_checked
+PPI,proton pump inhibitor,proton pump inhibitor (stomach acid reducer),CHV-UMLS,,,ai_checked
+EPO,erythropoietin,erythropoietin (a hormone that helps make red blood cells),CHV,,,ai_checked
+FFP,fresh frozen plasma,fresh frozen plasma,CHV,,,ai_checked
+DVT,deep vein thrombosis,deep vein thrombosis (a blood clot in a deep vein),CHV,,,ai_checked
+UTI,urinary tract infection,urinary tract infection,CHV,,,ai_checked
+EGD,esophagogastroduodenoscopy,upper endoscopy (esophagogastroduodenoscopy),written,,,ai_checked
+UTZ,ultrasound,ultrasound,written,,,ai_checked
+FOBT,fecal occult blood test,stool test for hidden blood (fecal occult blood test),CHV-UMLS,,,ai_checked
+NTG,nitroglycerin,nitroglycerin,CHV,,,ai_checked
+PCT,paracetamol,paracetamol,written,,(?<![A-Za-z0-9/])PCT(?=\s*\d),ai_checked
+UO,urine output,urine output,CHV-UMLS,,,ai_checked
+N/V,nausea and vomiting,nausea and vomiting,written,,,ai_checked
+STAT,urgent,urgent,CHV-UMLS,,,ai_checked
+WAB,whole abdomen,whole abdomen,written,,,ai_checked
+ETA,endotracheal aspirate,endotracheal aspirate (a sample from the breathing tube),written,,,ai_checked
+IR,Interventional Radiology,Interventional Radiology (image-guided procedure specialists),CHV,,,ai_checked
+OR,operating room,operating room,CHV-UMLS,,,ai_checked
+ER,emergency room,emergency room,CHV-UMLS,,,ai_checked
+FD,fast drip,fast drip,written,,,ai_checked
+HASCVD,hypertensive atherosclerotic cardiovascular disease,heart disease from high blood pressure and hardened arteries (hypertensive atherosclerotic cardiovascular disease),written,,,ai_checked
+ECG,electrocardiogram (ECG),"electrocardiogram (ECG, a heart tracing)",CHV-UMLS,,,ai_checked
+CARDIO,Cardiology,Cardiology (heart specialists),CHV,,,ai_checked
+GASTRO,Gastroenterology,Gastroenterology (digestive system specialists),CHV,,,ai_checked
+PULMO,Pulmonology,Pulmonology (lung specialists),CHV-UMLS,,,ai_checked
+NEPHRO,Nephrology,Nephrology (kidney specialists),CHV,,,ai_checked
+NEURO,Neurology,Neurology (brain and nerve specialists),CHV,,,ai_checked
+ONCO,Oncology,Oncology (cancer specialists),CHV,,,ai_checked
+HEMA,Hematology,Hematology (blood specialists),CHV,,,ai_checked
+IM,,,,,,ai_checked
+IDS,,,,,,ai_checked
+NOTES,,,,,,ai_checked
+AM,,,,,,ai_checked
+PM,,,,,,ai_checked
+DIAGNOSTICS,,,,,,ai_checked
+HOLD,,,,,,ai_checked
+ROTATOR,,,,,,ai_checked
+DIET,,,,,,ai_checked
+DRIPS,,,,,,ai_checked
+FLUIDS,,,,,,ai_checked
+FLUID,,,,,,ai_checked
+AIRWAY,,,,,,ai_checked
+ON,,,,,,ai_checked
+OF,osteorized feeding,blended tube feeding (osteorized feeding),written,,(?<![A-Za-z0-9/])OF(?= \d),ai_checked
+OFF,,,,,,ai_checked
+TOTAL,,,,,,ai_checked
+POST,,,,,,ai_checked
+OP,,,,,,ai_checked
+ORDERS,,,,,,ai_checked
+REVIEW,,,,,,ai_checked
+WARD,,,,,,ai_checked
+SENIOR,,,,,,ai_checked
+RESIDENT,,,,,,ai_checked
+PENDING,,,,,,ai_checked
+PROCEDURE,,,,,,ai_checked
+PROBLEM,,,,,,ai_checked
+LIST,,,,,,ai_checked
+MEDS,,,,,,ai_checked
+TARGETS,,,,,,ai_checked
+RATE,,,,,,ai_checked
+RENAL,,,,,,ai_checked
+COMPLETED,,,,,,ai_checked
+NEUROLOGY,,,,,,ai_checked
+ANESTHESIA,,,,,,ai_checked
+CARDIOLOGY,,,,,,ai_checked
+GASTROENTEROLOGY,,,,,,ai_checked
+PULMONOLOGY,,,,,,ai_checked
+CT,,,,,,ai_checked
+MRI,,,,,,ai_checked
+MRA,,,,,,ai_checked
+CPAP,,,,,,ai_checked
+VAC,,,,,,ai_checked
+BISAP,,,,,,ai_checked
+RANSON,,,,,,ai_checked
+APACHE,,,,,,ai_checked
+NYHA,,,,,,ai_checked
+FC,,,,,,ai_checked
+AHA,,,,,,ai_checked
+ACC/,,,,,,ai_checked
+SLU-SHMC,,,,,,ai_checked
+FOLFIRINOX,,,,,,ai_checked
+KOH,,,,,,ai_checked
+ORL-HNS,,,,,,ai_checked
+ORLHNS,,,,,,ai_checked
+ORL,,,,,,ai_checked
+HNS,,,,,,ai_checked
+IFC,indwelling Foley catheter,urinary catheter (indwelling Foley catheter),CHV,,,ai_checked
+SIVP,by slow intravenous push,by slow injection into a vein,written,,,ai_checked
+MV,mechanical ventilator,mechanical ventilator (breathing machine),CHV-UMLS,,,ai_checked
+LRS,lactated Ringer's solution,lactated Ringer's solution (a balanced salt solution),CHV,,,ai_checked
+I&O,intake and output,fluid intake and output,written,,(?<![A-Za-z0-9/])I\s?&\s?O(?![A-Za-z0-9/]),ai_checked
+Vt,tidal volume,tidal volume (breath size),CHV,,,ai_checked
+HS (bedtime),at bedtime,at bedtime,written,,(?:\b(?:in|at) |(?<=day ))HS(?![A-Za-z0-9/]),ai_checked
+APTT,activated partial thromboplastin time,blood clotting test (activated partial thromboplastin time),written,,,ai_checked
+HBsAg,hepatitis B surface antigen,hepatitis B test (HBsAg),written,,,ai_checked
+SGOT,aspartate aminotransferase (SGOT),"liver enzyme test (aspartate transaminase, SGOT)",written,,,ai_checked
+PACU,post-anesthesia care unit,recovery room after surgery (post-anesthesia care unit),written,,,ai_checked
+pantoprazole,pantoprazole,\g<0> (a stomach acid reducer),written,0.29,(?i:(?<![A-Za-z-])pantoprazole(?![A-Za-z-]))(?!\s*\(),ai_checked
+omeprazole,omeprazole,\g<0> (a stomach acid reducer),written,0.33,(?i:(?<![A-Za-z-])omeprazole(?![A-Za-z-]))(?!\s*\(),ai_checked
+ranitidine,ranitidine,\g<0> (a stomach acid reducer),written,0.32,(?i:(?<![A-Za-z-])ranitidine(?![A-Za-z-]))(?!\s*\(),ai_checked
+furosemide,furosemide,\g<0> (a water pill that removes extra fluid),written,0.28,(?i:(?<![A-Za-z-])furosemide(?![A-Za-z-]))(?!\s*\(),ai_checked
+fentanyl,fentanyl,\g<0> (a strong pain and sedation medicine),written,0.27,(?i:(?<![A-Za-z-])fentanyl(?![A-Za-z-]))(?!\s*\(),ai_checked
+salbutamol,salbutamol,\g<0> (an airway-relaxing medicine),FDA EPC,0.22,(?i:(?<![A-Za-z-])salbutamol(?![A-Za-z-]))(?!\s*\(),ai_checked
+ipratropium,ipratropium,\g<0> (an airway-relaxing medicine),FDA EPC,0.23,(?i:(?<![A-Za-z-])ipratropium(?![A-Za-z-]))(?!\s*\(),ai_checked
+levetiracetam,levetiracetam,\g<0> (an anti-seizure medicine),written,0.24,(?i:(?<![A-Za-z-])levetiracetam(?![A-Za-z-]))(?!\s*\(),ai_checked
+lactulose,lactulose,\g<0> (a laxative),written,0.21,(?i:(?<![A-Za-z-])lactulose(?![A-Za-z-]))(?!\s*\(),ai_checked
+Senokot,Senokot,\g<0> (a laxative),written,0.27,(?i:(?<![A-Za-z-])Senokot(?![A-Za-z-]))(?!\s*\(),ai_checked
+Dulcolax,Dulcolax,\g<0> (a laxative),written,0.19,(?i:(?<![A-Za-z-])Dulcolax(?![A-Za-z-]))(?!\s*\(),ai_checked
+ondansetron,ondansetron,\g<0> (an anti-vomiting medicine),written,0.24,(?i:(?<![A-Za-z-])ondansetron(?![A-Za-z-]))(?!\s*\(),ai_checked
+metoclopramide,metoclopramide,\g<0> (an anti-nausea medicine that speeds stomach emptying),FDA EPC,0.17,(?i:(?<![A-Za-z-])metoclopramide(?![A-Za-z-]))(?!\s*\(),ai_checked
+mannitol,mannitol,\g<0> (a medicine that draws out excess fluid),written,0.17,(?i:(?<![A-Za-z-])mannitol(?![A-Za-z-]))(?!\s*\(),ai_checked
+dexamethasone,dexamethasone,\g<0> (a steroid that reduces swelling and inflammation),written,0.29,(?i:(?<![A-Za-z-])dexamethasone(?![A-Za-z-]))(?!\s*\(),ai_checked
+hydrocortisone,hydrocortisone,\g<0> (a steroid),written,0.24,(?i:(?<![A-Za-z-])hydrocortisone(?![A-Za-z-]))(?!\s*\(),ai_checked
+telmisartan,telmisartan,\g<0> (a blood pressure medicine),written,0.17,(?i:(?<![A-Za-z-])telmisartan(?![A-Za-z-]))(?!\s*\(),ai_checked
+amlodipine,amlodipine,\g<0> (a blood pressure medicine),written,0.32,(?i:(?<![A-Za-z-])amlodipine(?![A-Za-z-]))(?!\s*\(),ai_checked
+losartan,losartan,\g<0> (a blood pressure medicine),written,0.29,(?i:(?<![A-Za-z-])losartan(?![A-Za-z-]))(?!\s*\(),ai_checked
+nicardipine,nicardipine,\g<0> (a blood pressure medicine),written,0.19,(?i:(?<![A-Za-z-])nicardipine(?![A-Za-z-]))(?!\s*\(),ai_checked
+clonidine,clonidine,\g<0> (a medicine that calms the nervous system and lowers blood pressure),FDA EPC,0.27,(?i:(?<![A-Za-z-])clonidine(?![A-Za-z-]))(?!\s*\(),ai_checked
+carvedilol,carvedilol,\g<0> (a heart and blood pressure medicine),written,0.25,(?i:(?<![A-Za-z-])carvedilol(?![A-Za-z-]))(?!\s*\(),ai_checked
+bisoprolol,bisoprolol,\g<0> (a heart and blood pressure medicine),written,0.23,(?i:(?<![A-Za-z-])bisoprolol(?![A-Za-z-]))(?!\s*\(),ai_checked
+metoprolol,metoprolol,\g<0> (a heart and blood pressure medicine),written,0.29,(?i:(?<![A-Za-z-])metoprolol(?![A-Za-z-]))(?!\s*\(),ai_checked
+esmolol,esmolol,\g<0> (a heart and blood pressure medicine),written,0.10,(?i:(?<![A-Za-z-])esmolol(?![A-Za-z-]))(?!\s*\(),ai_checked
+trimetazidine,trimetazidine,\g<0> (a heart medicine for chest pain),written,0.08,(?i:(?<![A-Za-z-])trimetazidine(?![A-Za-z-]))(?!\s*\(),ai_checked
+amiodarone,amiodarone,\g<0> (a heart rhythm medicine),written,0.30,(?i:(?<![A-Za-z-])amiodarone(?![A-Za-z-]))(?!\s*\(),ai_checked
+norepinephrine,norepinephrine,\g<0> (a medicine that supports the heartbeat and blood pressure),FDA EPC,0.36,(?i:(?<![A-Za-z-])norepinephrine(?![A-Za-z-]))(?!\s*\(),ai_checked
+dobutamine,dobutamine,\g<0> (a medicine that strengthens the heartbeat),written,0.26,(?i:(?<![A-Za-z-])dobutamine(?![A-Za-z-]))(?!\s*\(),ai_checked
+tranexamic acid,tranexamic acid,\g<0> (a medicine that helps stop bleeding),written,0.23,(?i:(?<![A-Za-z-])tranexamic\ acid(?![A-Za-z-]))(?!\s*\(),ai_checked
+enoxaparin,enoxaparin,\g<0> (a blood thinner),written,0.24,(?i:(?<![A-Za-z-])enoxaparin(?![A-Za-z-]))(?!\s*\(),ai_checked
+nimodipine,nimodipine,\g<0> (a medicine that keeps brain blood vessels from narrowing),written,0.34,(?i:(?<![A-Za-z-])nimodipine(?![A-Za-z-]))(?!\s*\(),ai_checked
+citicoline,citicoline,\g<0> (a medicine given to support brain recovery),written,0.13,(?i:(?<![A-Za-z-])citicoline(?![A-Za-z-]))(?!\s*\(),ai_checked
+octreotide,octreotide,\g<0> (a medicine that reduces gut secretions and blood flow to the gut),FDA EPC,0.18,(?i:(?<![A-Za-z-])octreotide(?![A-Za-z-]))(?!\s*\(),ai_checked
+lidocaine,lidocaine,\g<0> (a numbing medicine),written,0.26,(?i:(?<![A-Za-z-])lidocaine(?![A-Za-z-]))(?!\s*\(),ai_checked
+ketorolac,ketorolac,\g<0> (a pain medicine),written,0.22,(?i:(?<![A-Za-z-])ketorolac(?![A-Za-z-]))(?!\s*\(),ai_checked
+tramadol,tramadol,\g<0> (a pain medicine),written,0.21,(?i:(?<![A-Za-z-])tramadol(?![A-Za-z-]))(?!\s*\(),ai_checked
+oxycodone,oxycodone,\g<0> (a strong pain medicine),written,0.30,(?i:(?<![A-Za-z-])oxycodone(?![A-Za-z-]))(?!\s*\(),ai_checked
+midazolam,midazolam,\g<0> (a sedative),written,0.22,(?i:(?<![A-Za-z-])midazolam(?![A-Za-z-]))(?!\s*\(),ai_checked
+diazepam,diazepam,\g<0> (a sedative and anti-seizure medicine),written,0.29,(?i:(?<![A-Za-z-])diazepam(?![A-Za-z-]))(?!\s*\(),ai_checked
+alprazolam,alprazolam,\g<0> (a sedative),FDA EPC,0.31,(?i:(?<![A-Za-z-])alprazolam(?![A-Za-z-]))(?!\s*\(),ai_checked
+risperidone,risperidone,\g<0> (a calming antipsychotic medicine),FDA EPC,0.24,(?i:(?<![A-Za-z-])risperidone(?![A-Za-z-]))(?!\s*\(),ai_checked
+quetiapine,quetiapine,\g<0> (a calming antipsychotic medicine),FDA EPC,0.23,(?i:(?<![A-Za-z-])quetiapine(?![A-Za-z-]))(?!\s*\(),ai_checked
+baclofen,baclofen,\g<0> (a muscle relaxant),written,0.35,(?i:(?<![A-Za-z-])baclofen(?![A-Za-z-]))(?!\s*\(),ai_checked
+pregabalin,pregabalin,\g<0> (a nerve pain medicine),written,0.17,(?i:(?<![A-Za-z-])pregabalin(?![A-Za-z-]))(?!\s*\(),ai_checked
+metformin,metformin,\g<0> (a diabetes medicine),written,0.32,(?i:(?<![A-Za-z-])metformin(?![A-Za-z-]))(?!\s*\(),ai_checked
+rosuvastatin,rosuvastatin,\g<0> (a cholesterol medicine),written,0.29,(?i:(?<![A-Za-z-])rosuvastatin(?![A-Za-z-]))(?!\s*\(),ai_checked
+atorvastatin,atorvastatin,\g<0> (a cholesterol medicine),written,0.40,(?i:(?<![A-Za-z-])atorvastatin(?![A-Za-z-]))(?!\s*\(),ai_checked
+diphenhydramine,diphenhydramine,\g<0> (an allergy medicine),written,0.24,(?i:(?<![A-Za-z-])diphenhydramine(?![A-Za-z-]))(?!\s*\(),ai_checked
+fluconazole,fluconazole,\g<0> (an antifungal medicine),written,0.29,(?i:(?<![A-Za-z-])fluconazole(?![A-Za-z-]))(?!\s*\(),ai_checked
+mupirocin,mupirocin,\g<0> (an antibiotic ointment),written,0.21,(?i:(?<![A-Za-z-])mupirocin(?![A-Za-z-]))(?!\s*\(),ai_checked
+silver sulfadiazine,silver sulfadiazine,\g<0> (a burn and wound cream),written,0.38,(?i:(?<![A-Za-z-])silver\ sulfadiazine(?![A-Za-z-]))(?!\s*\(),ai_checked
+chlorhexidine,chlorhexidine,\g<0> (an antiseptic),written,0.23,(?i:(?<![A-Za-z-])chlorhexidine(?![A-Za-z-]))(?!\s*\(),ai_checked
+calcium gluconate,calcium gluconate,\g<0> (calcium given as a medicine),written,0.40,(?i:(?<![A-Za-z-])calcium\ gluconate(?![A-Za-z-]))(?!\s*\(),ai_checked
+sodium bicarbonate,sodium bicarbonate,\g<0> (a medicine that corrects acid in the blood),written,0.39,(?i:(?<![A-Za-z-])sodium\ bicarbonate(?![A-Za-z-]))(?!\s*\(),ai_checked
+iron sucrose,iron sucrose,\g<0> (iron given through a vein),written,0.19,(?i:(?<![A-Za-z-])iron\ sucrose(?![A-Za-z-]))(?!\s*\(),ai_checked
+medroxyprogesterone,medroxyprogesterone,\g<0> (a hormone medicine),written,0.24,(?i:(?<![A-Za-z-])medroxyprogesterone(?![A-Za-z-]))(?!\s*\(),ai_checked
+Difflam,Difflam,\g<0> (an anti-inflammatory throat spray),written,0.00,(?i:(?<![A-Za-z-])Difflam(?![A-Za-z-]))(?!\s*\(),ai_checked
+Glucerna,Glucerna,\g<0> (a diabetic nutrition formula),written,0.04,(?i:(?<![A-Za-z-])Glucerna(?![A-Za-z-]))(?!\s*\(),ai_checked
+cefepime,cefepime,\g<0> (an antibiotic),written,0.15,(?i:(?<![A-Za-z-])cefepime(?![A-Za-z-]))(?!\s*\(),ai_checked
+ceftazidime,ceftazidime,\g<0> (an antibiotic),written,0.19,(?i:(?<![A-Za-z-])ceftazidime(?![A-Za-z-]))(?!\s*\(),ai_checked
+ceftriaxone,ceftriaxone,\g<0> (an antibiotic),written,0.22,(?i:(?<![A-Za-z-])ceftriaxone(?![A-Za-z-]))(?!\s*\(),ai_checked
+cefuroxime,cefuroxime,\g<0> (an antibiotic),written,0.18,(?i:(?<![A-Za-z-])cefuroxime(?![A-Za-z-]))(?!\s*\(),ai_checked
+metronidazole,metronidazole,\g<0> (an antibiotic),written,0.24,(?i:(?<![A-Za-z-])metronidazole(?![A-Za-z-]))(?!\s*\(),ai_checked
+clindamycin,clindamycin,\g<0> (an antibiotic),written,0.25,(?i:(?<![A-Za-z-])clindamycin(?![A-Za-z-]))(?!\s*\(),ai_checked
+moxifloxacin,moxifloxacin,\g<0> (an antibiotic),written,0.21,(?i:(?<![A-Za-z-])moxifloxacin(?![A-Za-z-]))(?!\s*\(),ai_checked
+levofloxacin,levofloxacin,\g<0> (an antibiotic),written,0.18,(?i:(?<![A-Za-z-])levofloxacin(?![A-Za-z-]))(?!\s*\(),ai_checked
+azithromycin,azithromycin,\g<0> (an antibiotic),written,0.24,(?i:(?<![A-Za-z-])azithromycin(?![A-Za-z-]))(?!\s*\(),ai_checked
+ampicillin-sulbactam,ampicillin-sulbactam,\g<0> (an antibiotic),written,0.00,(?i:(?<![A-Za-z-])ampicillin\-sulbactam(?![A-Za-z-]))(?!\s*\(),ai_checked
+creatinine,creatinine,\g<0> (a kidney function test),written,0.44,(?i:(?<![A-Za-z-])creatinine(?![A-Za-z-]))(?!\s*\(),ai_checked
+urinalysis,urinalysis,\g<0> (a urine test),written,0.46,(?i:(?<![A-Za-z-])urinalysis(?![A-Za-z-]))(?!\s*\(),ai_checked
+procalcitonin,procalcitonin,\g<0> (a blood test for infection),written,0.03,(?i:(?<![A-Za-z-])procalcitonin(?![A-Za-z-]))(?!\s*\(),ai_checked
+lipase,lipase,\g<0> (a blood test for the pancreas),written,0.44,(?i:(?<![A-Za-z-])lipase(?![A-Za-z-]))(?!\s*\(),ai_checked
+amylase,amylase,\g<0> (a blood test for the pancreas),written,0.34,(?i:(?<![A-Za-z-])amylase(?![A-Za-z-]))(?!\s*\(),ai_checked
+bilirubin,bilirubin,\g<0> (a liver blood test),written,0.43,(?i:(?<![A-Za-z-])bilirubin(?![A-Za-z-]))(?!\s*\(),ai_checked
+d-dimer,d-dimer,\g<0> (a blood clot test),written,0.30,(?i:(?<![A-Za-z-])d\-dimer(?![A-Za-z-]))(?!\s*\(),ai_checked
+albumin,albumin,\g<0> (a blood protein),written,0.43,(?i:(?<![A-Za-z-])albumin(?![A-Za-z-]))(?!\s*\(),ai_checked
+spirometry,spirometry,\g<0> (a breathing test),written,0.38,(?i:(?<![A-Za-z-])spirometry(?![A-Za-z-]))(?!\s*\(),ai_checked
+sputum,sputum,\g<0> (phlegm),written,0.42,(?i:(?<![A-Za-z-])sputum(?![A-Za-z-]))(?!\s*\(),ai_checked
+melena,melena,"\g<0> (black, tarry stool from bleeding)",written,0.49,(?i:(?<![A-Za-z-])melena(?![A-Za-z-]))(?!\s*\(),ai_checked
+hematochezia,hematochezia,\g<0> (fresh blood in the stool),written,0.45,(?i:(?<![A-Za-z-])hematochezia(?![A-Za-z-]))(?!\s*\(),ai_checked
+hematoma,hematoma,\g<0> (a collection of pooled blood),written,0.39,(?i:(?<![A-Za-z-])hematoma(?![A-Za-z-]))(?!\s*\(),ai_checked
+dyspnea,dyspnea,\g<0> (shortness of breath),CHV-UMLS,0.45,(?i:(?<![A-Za-z-])dyspnea(?![A-Za-z-]))(?!\s*\(),ai_checked
+hypotension,hypotension,\g<0> (low blood pressure),CHV-UMLS,0.50,(?i:(?<![A-Za-z-])hypotension(?![A-Za-z-]))(?!\s*\(),ai_checked
+hypokalemia,hypokalemia,\g<0> (low potassium),written,0.38,(?i:(?<![A-Za-z-])hypokalemia(?![A-Za-z-]))(?!\s*\(),ai_checked
+hypernatremia,hypernatremia,\g<0> (high sodium),written,0.29,(?i:(?<![A-Za-z-])hypernatremia(?![A-Za-z-]))(?!\s*\(),ai_checked
+tachypnea,tachypnea,\g<0> (fast breathing),written,0.38,(?i:(?<![A-Za-z-])tachypnea(?![A-Za-z-]))(?!\s*\(),ai_checked
+jejunostomy,jejunostomy,\g<0> (a feeding tube into the small intestine),written,0.26,(?i:(?<![A-Za-z-])jejunostomy(?![A-Za-z-]))(?!\s*\(),ai_checked
+tracheostomy,tracheostomy,\g<0> (a breathing tube through the neck),written,0.41,(?i:(?<![A-Za-z-])tracheostomy(?![A-Za-z-]))(?!\s*\(),ai_checked
+craniotomy,craniotomy,\g<0> (surgery that opens the skull),written,0.29,(?i:(?<![A-Za-z-])craniotomy(?![A-Za-z-]))(?!\s*\(),ai_checked
+laparotomy,laparotomy,\g<0> (surgery that opens the abdomen),written,0.30,(?i:(?<![A-Za-z-])laparotomy(?![A-Za-z-]))(?!\s*\(),ai_checked
+intubation,intubation,\g<0> (placing a breathing tube),written,0.44,(?i:(?<![A-Za-z-])intubation(?![A-Za-z-]))(?!\s*\(),ai_checked
+lumbar puncture,lumbar puncture,\g<0> (a spinal tap),written,0.46,(?i:(?<![A-Za-z-])lumbar\ puncture(?![A-Za-z-]))(?!\s*\(),ai_checked
+angiogram,angiogram,\g<0> (an x-ray of blood vessels),written,0.43,(?i:(?<![A-Za-z-])angiogram(?![A-Za-z-]))(?!\s*\(),ai_checked
+dialyzer,dialyzer,\g<0> (the dialysis filter),written,0.27,(?i:(?<![A-Za-z-])dialyzer(?![A-Za-z-]))(?!\s*\(),ai_checked
+heplock,heplock,\g<0> (a capped IV line kept for later use),written,0.30,(?i:(?<![A-Za-z-])heplock(?![A-Za-z-]))(?!\s*\(),ai_checked
+suppository,suppository,\g<0> (medicine inserted into the rectum),written,0.28,(?i:(?<![A-Za-z-])suppository(?![A-Za-z-]))(?!\s*\(),ai_checked
+specimen,specimen,\g<0> (sample),written,0.45,(?i:(?<![A-Za-z-])specimen(?![A-Za-z-]))(?!\s*\(),ai_checked
+kcal,kcal,\g<0> (calories),written,0.00,(?i:(?<![A-Za-z-])kcal(?![A-Za-z-]))(?!\s*\(),ai_checked
+vial,vial,\g<0> (small medicine bottle),written,0.23,(?i:(?<![A-Za-z-])vial(?![A-Za-z-]))(?!\s*\(),ai_checked
+empagliflozin/linagliptin,empagliflozin/linagliptin,\g<0> (a diabetes medicine that also protects the heart and kidneys),FDA EPC,,(?i:(?<![A-Za-z/-])empagliflozin/linagliptin(?![A-Za-z/-]))(?!\s*\(),ai_checked
+empagliflozin-linagliptin,empagliflozin-linagliptin,\g<0> (a diabetes medicine that also protects the heart and kidneys),FDA EPC,,(?i:(?<![A-Za-z/-])empagliflozin-linagliptin(?![A-Za-z/-]))(?!\s*\(),ai_checked
+piperacillin-tazobactam,piperacillin-tazobactam,\g<0> (an antibiotic),FDA EPC,,(?i:(?<![A-Za-z/-])piperacillin-tazobactam(?![A-Za-z/-]))(?!\s*\(),ai_checked
+vancomycin,vancomycin,\g<0> (an antibiotic),FDA EPC,,(?i:(?<![A-Za-z/-])vancomycin(?![A-Za-z/-]))(?!\s*\(),ai_checked
+meropenem,meropenem,\g<0> (an antibiotic),FDA EPC,,(?i:(?<![A-Za-z/-])meropenem(?![A-Za-z/-]))(?!\s*\(),ai_checked
+cefazolin,cefazolin,\g<0> (an antibiotic),FDA EPC,,(?i:(?<![A-Za-z/-])cefazolin(?![A-Za-z/-]))(?!\s*\(),ai_checked
+tigecycline,tigecycline,\g<0> (an antibiotic),FDA EPC,,(?i:(?<![A-Za-z/-])tigecycline(?![A-Za-z/-]))(?!\s*\(),ai_checked
+clopidogrel,clopidogrel,\g<0> (a blood thinner that keeps platelets from clumping),FDA EPC,,(?i:(?<![A-Za-z/-])clopidogrel(?![A-Za-z/-]))(?!\s*\(),ai_checked
+aspirin,aspirin,\g<0> (a blood thinner that also relieves pain),written,,(?i:(?<![A-Za-z/-])aspirin(?![A-Za-z/-]))(?!\s*\(),ai_checked
+fondaparinux,fondaparinux,\g<0> (a blood thinner),FDA EPC,,(?i:(?<![A-Za-z/-])fondaparinux(?![A-Za-z/-]))(?!\s*\(),ai_checked
+fundaparinux,fundaparinux,\g<0> (a blood thinner),FDA EPC,,(?i:(?<![A-Za-z/-])fundaparinux(?![A-Za-z/-]))(?!\s*\(),ai_checked
+dapagliflozin,dapagliflozin,\g<0> (a diabetes medicine that also protects the heart and kidneys),FDA EPC,,(?i:(?<![A-Za-z/-])dapagliflozin(?![A-Za-z/-]))(?!\s*\(),ai_checked
+empagliflozin,empagliflozin,\g<0> (a diabetes medicine that also protects the heart and kidneys),FDA EPC,,(?i:(?<![A-Za-z/-])empagliflozin(?![A-Za-z/-]))(?!\s*\(),ai_checked
+linagliptin,linagliptin,\g<0> (a diabetes medicine),FDA EPC,,(?i:(?<![A-Za-z/-])linagliptin(?![A-Za-z/-]))(?!\s*\(),ai_checked
+glimepiride,glimepiride,\g<0> (a diabetes medicine),FDA EPC,,(?i:(?<![A-Za-z/-])glimepiride(?![A-Za-z/-]))(?!\s*\(),ai_checked
+gliclazide,gliclazide,\g<0> (a diabetes medicine),written,,(?i:(?<![A-Za-z/-])gliclazide(?![A-Za-z/-]))(?!\s*\(),ai_checked
+spironolactone,spironolactone,\g<0> (a water pill that keeps potassium),FDA EPC,,(?i:(?<![A-Za-z/-])spironolactone(?![A-Za-z/-]))(?!\s*\(),ai_checked
+febuxostat,febuxostat,\g<0> (a medicine that lowers uric acid),FDA EPC,,(?i:(?<![A-Za-z/-])febuxostat(?![A-Za-z/-]))(?!\s*\(),ai_checked
+ranolazine,ranolazine,\g<0> (a chest pain medicine),FDA EPC,,(?i:(?<![A-Za-z/-])ranolazine(?![A-Za-z/-]))(?!\s*\(),ai_checked
+labetalol,labetalol,\g<0> (a medicine that slows the heart and lowers blood pressure),FDA EPC,,(?i:(?<![A-Za-z/-])labetalol(?![A-Za-z/-]))(?!\s*\(),ai_checked
+ivabradine,ivabradine,\g<0> (a medicine that slows the heart rate),FDA EPC,,(?i:(?<![A-Za-z/-])ivabradine(?![A-Za-z/-]))(?!\s*\(),ai_checked
+valsartan,valsartan,\g<0> (a blood pressure medicine),FDA EPC,,(?i:(?<![A-Za-z/-])valsartan(?![A-Za-z/-]))(?!\s*\(),ai_checked
+celecoxib,celecoxib,\g<0> (an anti-inflammatory pain medicine),FDA EPC,,(?i:(?<![A-Za-z/-])celecoxib(?![A-Za-z/-]))(?!\s*\(),ai_checked
+paracetamol,paracetamol,\g<0> (a pain and fever medicine),written,,(?i:(?<![A-Za-z/-])paracetamol(?![A-Za-z/-]))(?!\s*\(),ai_checked
+N-acetylcysteine,N-acetylcysteine,\g<0> (an antioxidant medicine that also thins mucus),written,,(?i:(?<![A-Za-z/-])N-acetylcysteine(?![A-Za-z/-]))(?!\s*\(),ai_checked
+rebamipide,rebamipide,\g<0> (a medicine that protects the stomach lining),written,,(?i:(?<![A-Za-z/-])rebamipide(?![A-Za-z/-]))(?!\s*\(),ai_checked
+edaravone,edaravone,\g<0> (a medicine that protects brain cells),written,,(?i:(?<![A-Za-z/-])edaravone(?![A-Za-z/-]))(?!\s*\(),ai_checked
+Duavent,Duavent,"\g<0> (salbutamol and ipratropium, airway-relaxing medicines)",FDA EPC,,(?i:(?<![A-Za-z/-])Duavent(?![A-Za-z/-]))(?!\s*\(),ai_checked
+Pulmodual,Pulmodual,"\g<0> (salbutamol and ipratropium, airway-relaxing medicines)",FDA EPC,,(?i:(?<![A-Za-z/-])Pulmodual(?![A-Za-z/-]))(?!\s*\(),ai_checked
+Zynapse,Zynapse,"\g<0> (citicoline, a medicine given to support brain recovery)",written,,(?i:(?<![A-Za-z/-])Zynapse(?![A-Za-z/-]))(?!\s*\(),ai_checked
+Neuroaid,Neuroaid,\g<0> (a herbal supplement for stroke recovery),written,,(?i:(?<![A-Za-z/-])Neuroaid(?![A-Za-z/-]))(?!\s*\(),ai_checked
+Keltican,Keltican,\g<0> (a nerve vitamin supplement),written,,(?i:(?<![A-Za-z/-])Keltican(?![A-Za-z/-]))(?!\s*\(),ai_checked
+Coralan,Coralan,"\g<0> (ivabradine, a medicine that slows the heart rate)",FDA EPC,,(?i:(?<![A-Za-z/-])Coralan(?![A-Za-z/-]))(?!\s*\(),ai_checked
+Vestar,Vestar,"\g<0> (trimetazidine, a heart medicine for chest pain)",written,,(?i:(?<![A-Za-z/-])Vestar(?![A-Za-z/-]))(?!\s*\(),ai_checked
+Ca gluconate,calcium gluconate,calcium gluconate (calcium given as a medicine),written,,(?<![A-Za-z])Ca gluconate(?![A-Za-z]),ai_checked
+ambroxol,ambroxol,\g<0> (a medicine that thins mucus),written,,(?i:(?<![A-Za-z/-])ambroxol(?![A-Za-z/-]))(?!\s*\(),ai_checked

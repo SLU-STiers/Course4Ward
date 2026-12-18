@@ -40,7 +40,14 @@ class OllamaClientUnitTests(unittest.TestCase):
         self.assertIn("A prior summary", prompt)
         self.assertIn("summarize ONLY the CURRENT orders", prompt)
         self.assertIn("Use a shorter paragraph", prompt)
-        self.assertIn("CBC tomorrow", prompt)
+        self.assertIn("complete blood count (a routine blood test) tomorrow", prompt)
+
+    def test_prompt_spells_out_listed_abbreviations_and_flags_unlisted_ones(self):
+        prompt = ollama_client.build_prompt("Ceftriaxone 2g IV OD\nSend PCR for dengue")
+
+        self.assertIn("Ceftriaxone (an antibiotic) 2g through a vein once a day", prompt)
+        self.assertIn("not on the list: PCR.", prompt)
+        self.assertNotIn("not on the list", ollama_client.build_prompt("CBC tomorrow"))
 
     def test_generate_summary_sends_prompt_to_selected_model(self):
         response = SimpleNamespace(

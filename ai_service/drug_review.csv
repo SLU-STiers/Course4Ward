@@ -1,0 +1,183 @@
+name,medrt_name,current,epc_class,several_classes,unmapped_class,uses,uses_list,draft,source
+ace inhibitors/arbs,,certain blood pressure medicines (ACE inhibitors/ARBs),,,,0,,,not found: hand-write
+acid,,,,,,0,,,not found: hand-write
+acids,,,,,,0,,,not found: hand-write
+adenosine,adenosine,,Adenosine Receptor Agonist,,,4,"Nutritional and Metabolic Diseases; Tachycardia, Atrioventricular Nodal Reentry; Tachycardia, Paroxysmal; Wolff-Parkinson-White Syndrome",a heart rhythm medicine,FDA EPC + MED-RT (NLM RxClass)
+albumin,,(a blood protein),,,,0,,,not found: hand-write
+alprazolam,alprazolam,(an anti-anxiety medicine),Benzodiazepine,,,3,Agoraphobia; Depressive Disorder; Panic Disorder,a sedative,FDA EPC + MED-RT (NLM RxClass)
+ambroxol,,,,,,0,,,not found: hand-write
+amiodarone,amiodarone,(a heart rhythm medicine),Antiarrhythmic,,,2,"Tachycardia, Supraventricular; Ventricular Fibrillation",a heart rhythm medicine,FDA EPC + MED-RT (NLM RxClass)
+amlodipine,amlodipine,(a blood pressure medicine),Calcium Channel Blocker; Dihydropyridine Calcium Channel Blocker,yes,,3,"Angina Pectoris, Variant; Coronary Artery Disease; Hypertension",a medicine that relaxes blood vessels,FDA EPC + MED-RT (NLM RxClass)
+amphoter,pantoprazole,,Proton Pump Inhibitor,,,5,Esophagitis; Gastroesophageal Reflux; Heartburn; Helicobacter Infections; Zollinger-Ellison Syndrome,a stomach acid reducer,FDA EPC + MED-RT (NLM RxClass)
+ampicillin-sulbactam,ampicillin-sulbactam,(an antibiotic),Penicillin-class Antibacterial; beta Lactamase Inhibitor,yes,,23,"Acinetobacter Infections; Actinomycosis; Bites, Human; Dysentery, Bacillary; Endocarditis, Bacterial; Escherichia coli Infections; Gonorrhea; Haemophilus Infections; Intraabdominal Infections; Klebsiella Infections; Listeriosis; Meningitis, Bacterial",an antibiotic,FDA EPC + MED-RT (NLM RxClass)
+another,,,,,,0,,,not found: hand-write
+arixtra,fondaparinux,,Factor Xa Inhibitor,,,4,Postoperative Complications; Pulmonary Embolism; Thromboembolism; Venous Thrombosis,a blood thinner,FDA EPC + MED-RT (NLM RxClass)
+aspart,,,,,,0,,,not found: hand-write
+aspirin,aspirin,,Nonsteroidal Anti-inflammatory Drug; Platelet Aggregation Inhibitor,yes,,11,"Arthritis, Rheumatoid; Cerebral Infarction; Fever; Gout; Inflammation; Ischemic Attack, Transient; Myocardial Infarction; Osteoarthritis; Pain; Pre-Eclampsia; Rheumatic Fever",a blood thinner that keeps platelets from clumping,FDA EPC + MED-RT (NLM RxClass)
+atorvastatin,atorvastatin,(a cholesterol medicine),HMG-CoA Reductase Inhibitor,,,4,Coronary Artery Disease; Hypercholesterolemia; Hyperlipoproteinemias; Hypertriglyceridemia,a cholesterol medicine,FDA EPC + MED-RT (NLM RxClass)
+avibactum,avibactam,,beta Lactamase Inhibitor,,,5,Escherichia coli Infections; Intraabdominal Infections; Klebsiella Infections; Proteus Infections; Pseudomonas Infections,,FDA EPC + MED-RT (NLM RxClass)
+azithromycin,azithromycin,(an antibiotic),Macrolide Antimicrobial,,,14,"Bacterial Infections; Chlamydia Infections; Endocarditis, Bacterial; Haemophilus Infections; Mycobacterium Infections, Nontuberculous; Neisseriaceae Infections; Otitis Media; Pneumonia, Mycoplasma; Protozoan Infections; Skin Diseases, Infectious; Staphylococcal Infections; Streptococcal Infections",an antibiotic,FDA EPC + MED-RT (NLM RxClass)
+baclofen,baclofen,(a muscle relaxant),gamma-Aminobutyric Acid-ergic Agonist,,,13,"Cerebral Palsy; Hiccup; Huntington Disease; Intractable Pain; Multiple Sclerosis; Muscle Spasticity; Myelitis, Transverse; Spinal Cord Injuries; Spinal Cord Ischemia; Spinal Cord Neoplasms; Spondylolysis; Trigeminal Neuralgia",a muscle relaxant,FDA EPC + MED-RT (NLM RxClass)
+bicarbonate,sodium bicarbonate,,,,,8,"Acidosis, Renal Tubular; Drug Overdose; Drug-Related Side Effects and Adverse Reactions; Dyspepsia; Gastroesophageal Reflux; Heart Arrest; Heartburn; Hyperkalemia",,FDA EPC + MED-RT (NLM RxClass)
+bisoprolol,bisoprolol,(a heart and blood pressure medicine),beta-Adrenergic Blocker,,,5,"Angina Pectoris; Heart Failure; Hypertension; Myocardial Infarction; Tachycardia, Supraventricular",a medicine that slows the heart and lowers blood pressure,FDA EPC + MED-RT (NLM RxClass)
+calcium gluconate,calcium gluconate,(a calcium supplement),,,,7,"Heart Arrest; Hyperkalemia; Hypocalcemia; Osteoporosis; Osteoporosis, Postmenopausal; Spider Bites; Tetany",,FDA EPC + MED-RT (NLM RxClass)
+carbidopa,carbidopa,,Aromatic Amino Acid Decarboxylation Inhibitor,,,1,Parkinson Disease,,FDA EPC + MED-RT (NLM RxClass)
+carvedilol,carvedilol,(a heart and blood pressure medicine),alpha-Adrenergic Blocker; beta-Adrenergic Blocker,yes,,4,Angina Pectoris; Heart Failure; Hypertension; Myocardial Infarction,a medicine that slows the heart and lowers blood pressure,FDA EPC + MED-RT (NLM RxClass)
+cbg,,finger-prick blood sugar (capillary blood glucose),,,,0,,,not found: hand-write
+cefazolin,cefazolin,,Cephalosporin Antibacterial,,,12,"Bites, Human; Endocarditis, Bacterial; Escherichia coli Infections; Klebsiella Infections; Pneumonia, Bacterial; Proteus Infections; Skin Diseases, Bacterial; Soft Tissue Infections; Staphylococcal Infections; Streptococcal Infections; Surgical Wound Infection; Urinary Tract Infections",an antibiotic,FDA EPC + MED-RT (NLM RxClass)
+cefepime,cefepime,(an antibiotic),Cephalosporin Antibacterial,,,19,"Acinetobacter Infections; Bacteroides Infections; Bone Diseases, Infectious; Escherichia coli Infections; Fever; Haemophilus Infections; Klebsiella Infections; Neutropenia; Pneumonia, Bacterial; Proteus Infections; Pseudomonas Infections; Pyelonephritis",an antibiotic,FDA EPC + MED-RT (NLM RxClass)
+ceftazidime,ceftazidime,(an antibiotic),Cephalosporin Antibacterial,,,18,"Acinetobacter Infections; Bone Diseases, Infectious; Escherichia coli Infections; Fever; Haemophilus Infections; Klebsiella Infections; Meningitis, Bacterial; Neutropenia; Pneumonia, Bacterial; Proteus Infections; Pseudomonas Infections; Sepsis",an antibiotic,FDA EPC + MED-RT (NLM RxClass)
+ceftriaxone,ceftriaxone,(an antibiotic),Cephalosporin Antibacterial,,,28,"Acinetobacter Infections; Bacteroidaceae Infections; Bone Diseases, Infectious; Chancroid; Clostridium Infections; Enteritis; Epididymitis; Escherichia coli Infections; Gonorrhea; Klebsiella Infections; Lyme Disease; Meningitis, Bacterial",an antibiotic,FDA EPC + MED-RT (NLM RxClass)
+cefuroxime,cefuroxime,(an antibiotic),Cephalosporin Antibacterial,,,16,"Bone Diseases, Infectious; Escherichia coli Infections; Gonorrhea; Haemophilus Infections; Impetigo; Klebsiella Infections; Lyme Disease; Meningitis, Bacterial; Pharyngitis; Pneumonia, Bacterial; Proteus Infections; Sepsis",an antibiotic,FDA EPC + MED-RT (NLM RxClass)
+celecoxib,celecoxib,,Nonsteroidal Anti-inflammatory Drug,,,5,"Adenomatous Polyposis Coli; Arthritis, Rheumatoid; Dysmenorrhea; Osteoarthritis; Spondylitis, Ankylosing",an anti-inflammatory pain medicine,FDA EPC + MED-RT (NLM RxClass)
+citicoline,,(a medicine given to support brain recovery),,,,0,,,not found: hand-write
+clindamycin,clindamycin,(an antibiotic),Lincosamide Antibacterial,,,9,"Acne Vulgaris; Actinomycetales Infections; Bacteroides Infections; Endocarditis, Bacterial; Pneumonia, Pneumocystis; Staphylococcal Infections; Streptococcal Infections; Toxoplasmosis; Vaginosis, Bacterial",an antibiotic,FDA EPC + MED-RT (NLM RxClass)
+clonidine,clonidine,(a blood pressure medicine),Central alpha-2 Adrenergic Agonist,,,13,"Alcohol-Induced Disorders, Nervous System; Attention Deficit Disorder with Hyperactivity; Diarrhea; Dysmenorrhea; Glaucoma; Hot Flashes; Hypertension; Intractable Pain; Muscle Spasticity; Opioid-Related Disorders; Sialorrhea; Substance Withdrawal Syndrome",a medicine that calms the nervous system and lowers blood pressure,FDA EPC + MED-RT (NLM RxClass)
+clopidogrel,clopidogrel,,P2Y12 Platelet Inhibitor,,,3,Cerebral Infarction; Coronary Thrombosis; Myocardial Infarction,a blood thinner that keeps platelets from clumping,FDA EPC + MED-RT (NLM RxClass)
+co-typed,,,,,,0,,,not found: hand-write
+combivent,albuterol/ipratropium,,Anticholinergic; beta2-Adrenergic Agonist,,,7,"Asthma; Asthma, Exercise-Induced; Bronchial Spasm; Bronchitis; Pulmonary Emphysema; Rhinitis, Allergic, Perennial; Rhinitis, Vasomotor",an airway-relaxing medicine,FDA EPC + MED-RT (NLM RxClass)
+concentrate,,,,,,0,,,not found: hand-write
+coralan,ivabradine,,Hyperpolarization-activated Cyclic Nucleotide-gated Channel Blocker,,,1,Heart Failure,a medicine that slows the heart rate,FDA EPC + MED-RT (NLM RxClass)
+craniotomy,,(surgery that opens the skull),,,,0,,,not found: hand-write
+cs,,culture and sensitivity (a test for germs and the antibiotics that work on them),,,,0,,,not found: hand-write
+dapagliflozin,dapagliflozin,,Sodium-Glucose Cotransporter 2 Inhibitor,,,2,"Diabetes Mellitus, Type 2; Heart Failure",a diabetes medicine that also protects the heart and kidneys,FDA EPC + MED-RT (NLM RxClass)
+dexamethasone,dexamethasone,(a steroid that reduces swelling and inflammation),Corticosteroid,,,25,"Addison Disease; Asthma; Brain Edema; Bursitis; Colitis, Ulcerative; Collagen Diseases; Dermatitis Herpetiformis; Hypercalcemia; Iritis; Keratitis; Leukemia; Lupus Erythematosus, Systemic",a steroid that calms inflammation,FDA EPC + MED-RT (NLM RxClass)
+diazepam,diazepam,(a sedative and anti-seizure medicine),Benzodiazepine,,,4,Alcohol Withdrawal Delirium; Muscle Spasticity; Panic Disorder; Status Epilepticus,a sedative,FDA EPC + MED-RT (NLM RxClass)
+dibencozide,,,,,,0,,,not found: hand-write
+dinitrate,,,,,,0,,,not found: hand-write
+diphenhydramine,diphenhydramine,(an allergy medicine),Histamine-1 Receptor Antagonist,,,7,"Anxiety Disorders; Motion Sickness; Nausea; Rhinitis, Allergic, Perennial; Sleep Initiation and Maintenance Disorders; Sneezing; Urticaria",an allergy medicine (antihistamine),FDA EPC + MED-RT (NLM RxClass)
+dobutamine,dobutamine,(a medicine that strengthens the heartbeat),beta-Adrenergic Agonist,,,1,"Cardiac Output, Low",,FDA EPC + MED-RT (NLM RxClass)
+drip,,,,,,0,,,not found: hand-write
+duavent,albuterol/ipratropium,,Anticholinergic; beta2-Adrenergic Agonist,,,7,"Asthma; Asthma, Exercise-Induced; Bronchial Spasm; Bronchitis; Pulmonary Emphysema; Rhinitis, Allergic, Perennial; Rhinitis, Vasomotor",an airway-relaxing medicine,FDA EPC + MED-RT (NLM RxClass)
+dulcolax,dulcolax,(a laxative),Stimulant Laxative,,,1,Constipation,a laxative,FDA EPC + MED-RT (NLM RxClass)
+edaravone,edaravone,,,,,1,Amyotrophic Lateral Sclerosis,,FDA EPC + MED-RT (NLM RxClass)
+enoxaparin,enoxaparin,(a blood thinner),Low Molecular Weight Heparin,,,7,"Angina, Unstable; Myocardial Infarction; Postoperative Complications; Pulmonary Embolism; Thromboembolism; Thrombophlebitis; Venous Thrombosis",a blood thinner,FDA EPC + MED-RT (NLM RxClass)
+entresto,sacubitril/valsartan,,Angiotensin 2 Receptor Blocker,,,4,"Diabetic Nephropathies; Heart Failure; Hypertension; Ventricular Dysfunction, Left",a blood pressure medicine,FDA EPC + MED-RT (NLM RxClass)
+epa-dha,,fish oil (EPA-DHA),,,,0,,,not found: hand-write
+erceflora,,,,,,0,,,not found: hand-write
+esmolol,esmolol,(a heart and blood pressure medicine),beta-Adrenergic Blocker,,,7,"Angina Pectoris; Heart Failure; Hypertension; Myocardial Infarction; Tachycardia, Supraventricular; Tachycardia, Ventricular; Ventricular Fibrillation",a medicine that slows the heart and lowers blood pressure,FDA EPC + MED-RT (NLM RxClass)
+ezoprole,esomeprazole,,Proton Pump Inhibitor,,,7,Duodenal Ulcer; Esophagitis; Gastroesophageal Reflux; Heartburn; Helicobacter Infections; Stomach Ulcer; Zollinger-Ellison Syndrome,a stomach acid reducer,FDA EPC + MED-RT (NLM RxClass)
+febuxostat,febuxostat,,Xanthine Oxidase Inhibitor,,,1,Gout,a medicine that lowers uric acid,FDA EPC + MED-RT (NLM RxClass)
+feeding,,,,,,0,,,not found: hand-write
+fentanyl,fentanyl,(a strong pain and sedation medicine),Opioid Agonist,,,1,Pain,a strong pain medicine,FDA EPC + MED-RT (NLM RxClass)
+feso4,ferrous sulfate,ferrous sulfate (an iron supplement),,,,2,"Anemia, Iron-Deficiency; Pregnancy Complications, Hematologic",,FDA EPC + MED-RT (NLM RxClass)
+fluconazole,fluconazole,(an antifungal medicine),Azole Antifungal,,,11,"AIDS-Related Opportunistic Infections; Blastomycosis; Candidiasis, Chronic Mucocutaneous; Candidiasis, Oral; Candidiasis, Vulvovaginal; Coccidioidomycosis; Fungemia; Histoplasmosis; Meningitis, Cryptococcal; Pneumonia; Urinary Tract Infections",an antifungal medicine,FDA EPC + MED-RT (NLM RxClass)
+forte,,,,,,0,,,not found: hand-write
+fundaparinux,fondaparinux,,Factor Xa Inhibitor,,,4,Postoperative Complications; Pulmonary Embolism; Thromboembolism; Venous Thrombosis,a blood thinner,FDA EPC + MED-RT (NLM RxClass)
+furosemide,furosemide,(a water pill that removes extra fluid),Loop Diuretic,,,9,"Acute Kidney Injury; Ascites; Edema; Heart Failure; Hypertension; Kidney Failure, Chronic; Liver Cirrhosis; Nephrotic Syndrome; Pulmonary Edema",a water pill that removes extra fluid,FDA EPC + MED-RT (NLM RxClass)
+gargle,,,,,,0,,,not found: hand-write
+gi solution,,glucose-insulin solution,,,,0,,,not found: hand-write
+give,,,,,,0,,,not found: hand-write
+gliclazide,,,,,,0,,,not found: hand-write
+glimepiride,glimepiride,,Sulfonylurea,,,1,"Diabetes Mellitus, Type 2",a diabetes medicine,FDA EPC + MED-RT (NLM RxClass)
+gluconate,,,,,,0,,,not found: hand-write
+glyceryl trinitrate,nitroglycerin,,Nitrate Vasodilator,,,8,"Angina Pectoris; Eclampsia; Esophageal Spasm, Diffuse; Fissure in Ano; Heart Failure; Hypertension, Pulmonary; Intraoperative Complications; Myocardial Infarction",a medicine that widens the heart's blood vessels,FDA EPC + MED-RT (NLM RxClass)
+glyxambi,empagliflozin/linagliptin,,Dipeptidyl Peptidase 4 Inhibitor; Sodium-Glucose Cotransporter 2 Inhibitor,,,2,"Cardiovascular Diseases; Diabetes Mellitus, Type 2",a diabetes medicine that also protects the heart and kidneys,FDA EPC + MED-RT (NLM RxClass)
+hnbb,scopolamine,"hyoscine (HNBB, an anti-cramping medicine)",Anticholinergic,,,10,"Colonic Diseases; Diverticulitis; Dysentery; Facial Paralysis; Iridocyclitis; Motion Sickness; Nausea; Parkinson Disease, Postencephalitic; Rhinitis, Vasomotor; Vomiting",a medicine that relaxes the airways and gut muscles,FDA EPC + MED-RT (NLM RxClass)
+hrze,isoniazid/rifampin/pyrazinamide/ethambutol,anti-tuberculosis medicines (HRZE),Antimycobacterial; Rifamycin Antibacterial,,,10,"AIDS-Related Opportunistic Infections; Brucellosis; Haemophilus Infections; Legionnaires' Disease; Leprosy; Meningitis, Bacterial; Meningitis, Meningococcal; Mycobacterium Infections, Nontuberculous; Staphylococcal Infections; Tuberculosis",a tuberculosis medicine,FDA EPC + MED-RT (NLM RxClass)
+hydrochloride,,,,,,0,,,not found: hand-write
+hydrocortisone,hydrocortisone,(a steroid),Corticosteroid,,,15,"Adrenal Hyperplasia, Congenital; Adrenal Insufficiency; Colitis, Ulcerative; Dermatitis, Contact; Facial Dermatoses; Foot Dermatoses; Hand Dermatoses; Hemorrhoids; Inflammation; Leg Dermatoses; Pruritus Ani; Rheumatic Diseases",a steroid that calms inflammation,FDA EPC + MED-RT (NLM RxClass)
+incorporate,,,,,,0,,,not found: hand-write
+infusion,,,,,,0,,,not found: hand-write
+inhaler,,,,,,0,,,not found: hand-write
+initial,,,,,,0,,,not found: hand-write
+ipratropium,ipratropium,(an airway-opening medicine),Anticholinergic,,,5,"Bronchial Spasm; Bronchitis; Pulmonary Emphysema; Rhinitis, Allergic, Perennial; Rhinitis, Vasomotor",a medicine that relaxes the airways and gut muscles,FDA EPC + MED-RT (NLM RxClass)
+ivabradine,ivabradine,,Hyperpolarization-activated Cyclic Nucleotide-gated Channel Blocker,,,1,Heart Failure,a medicine that slows the heart rate,FDA EPC + MED-RT (NLM RxClass)
+jejunostomy,,(a feeding tube into the small intestine),,,,0,,,not found: hand-write
+kcl,potassium chloride,potassium chloride (a potassium supplement),,,,1,Hypokalemia,,FDA EPC + MED-RT (NLM RxClass)
+kefurox,cefuroxime,,Cephalosporin Antibacterial,,,16,"Bone Diseases, Infectious; Escherichia coli Infections; Gonorrhea; Haemophilus Infections; Impetigo; Klebsiella Infections; Lyme Disease; Meningitis, Bacterial; Pharyngitis; Pneumonia, Bacterial; Proteus Infections; Sepsis",an antibiotic,FDA EPC + MED-RT (NLM RxClass)
+keltican,,,,,,0,,,not found: hand-write
+kenzapin,nicardipine,,Dihydropyridine Calcium Channel Blocker,,,3,"Angina Pectoris, Variant; Angina, Stable; Hypertension",a medicine that relaxes blood vessels,FDA EPC + MED-RT (NLM RxClass)
+ketomed,ketorolac,,Cyclooxygenase Inhibitor; Nonsteroidal Anti-inflammatory Drug,yes,,4,"Conjunctivitis, Allergic; Inflammation; Pain; Photophobia",an anti-inflammatory pain medicine,FDA EPC + MED-RT (NLM RxClass)
+ketorolac,ketorolac,(a pain medicine),Cyclooxygenase Inhibitor; Nonsteroidal Anti-inflammatory Drug,yes,,4,"Conjunctivitis, Allergic; Inflammation; Pain; Photophobia",an anti-inflammatory pain medicine,FDA EPC + MED-RT (NLM RxClass)
+labetalol,labetalol,,beta-Adrenergic Blocker,,,4,"Angina Pectoris; Heart Failure; Hypertension, Malignant; Myocardial Infarction",a medicine that slows the heart and lowers blood pressure,FDA EPC + MED-RT (NLM RxClass)
+lactulose,lactulose,(a laxative),Osmotic Laxative,,,2,Constipation; Hepatic Encephalopathy,a laxative,FDA EPC + MED-RT (NLM RxClass)
+laparotomy,,(surgery that opens the abdomen),,,,0,,,not found: hand-write
+lasix,furosemide,,Loop Diuretic,,,9,"Acute Kidney Injury; Ascites; Edema; Heart Failure; Hypertension; Kidney Failure, Chronic; Liver Cirrhosis; Nephrotic Syndrome; Pulmonary Edema",a water pill that removes extra fluid,FDA EPC + MED-RT (NLM RxClass)
+lepixa,,,,,,0,,,not found: hand-write
+levetiracetam,levetiracetam,(an anti-seizure medicine),,,,3,"Epilepsies, Partial; Epilepsy, Tonic-Clonic; Myoclonic Epilepsy, Juvenile",,FDA EPC + MED-RT (NLM RxClass)
+leviteracetam,levetiracetam,,,,,3,"Epilepsies, Partial; Epilepsy, Tonic-Clonic; Myoclonic Epilepsy, Juvenile",,FDA EPC + MED-RT (NLM RxClass)
+levodropropizine,,,,,,0,,,not found: hand-write
+levofloxacin,levofloxacin,(an antibiotic),Fluoroquinolone Antibacterial,,,20,"Bronchitis; Chlamydia Infections; Escherichia coli Infections; Eye Infections, Bacterial; Haemophilus Infections; Klebsiella Infections; Legionnaires' Disease; Maxillary Sinusitis; Mycoplasma Infections; Pneumonia, Bacterial; Proteus Infections; Pseudomonas Infections",an antibiotic,FDA EPC + MED-RT (NLM RxClass)
+lidocaine,lidocaine,(a numbing medicine),Amide Local Anesthetic; Antiarrhythmic,yes,,11,"Burns; Drug-Related Side Effects and Adverse Reactions; Esophageal Diseases; Mouth Diseases; Myocardial Infarction; Pain; Tachycardia, Paroxysmal; Tachycardia, Ventricular; Ventricular Dysfunction; Ventricular Fibrillation; Ventricular Premature Complexes",a numbing medicine,FDA EPC + MED-RT (NLM RxClass)
+linagliptin,linagliptin,,Dipeptidyl Peptidase 4 Inhibitor,,,1,"Diabetes Mellitus, Type 2",a diabetes medicine,FDA EPC + MED-RT (NLM RxClass)
+losartan,losartan,(a blood pressure medicine),Angiotensin 2 Receptor Blocker,,,5,"Diabetic Nephropathies; Heart Failure; Hypertension; Hypertrophy, Left Ventricular; Ventricular Dysfunction, Left",a blood pressure medicine,FDA EPC + MED-RT (NLM RxClass)
+make,,,,,,0,,,not found: hand-write
+mannitol,mannitol,(a medicine that draws out excess fluid),Osmotic Diuretic,,,13,"Acute Kidney Injury; Anuria; Ascites; Brain Edema; Craniocerebral Trauma; Drug-Related Side Effects and Adverse Reactions; Edema, Cardiac; Hyperuricemia; Ocular Hypertension; Oliguria; Postoperative Complications; Prostatic Diseases",a medicine that draws out excess fluid,FDA EPC + MED-RT (NLM RxClass)
+medroxyprogesterone,medroxyprogesterone,(a hormone medicine),Progestin,,,8,"Amenorrhea; Breast Neoplasms; Carcinoma, Renal Cell; Endometrial Hyperplasia; Endometrial Neoplasms; Hypoventilation; Pregnancy; Uterine Hemorrhage",a hormone medicine,FDA EPC + MED-RT (NLM RxClass)
+meropenem,meropenem,,Penem Antibacterial,,,14,"Appendicitis; Bacteroides Infections; Escherichia coli Infections; Fever; Klebsiella Infections; Meningitis, Haemophilus; Meningitis, Meningococcal; Meningitis, Pneumococcal; Neutropenia; Peritonitis; Pseudomonas Infections; Respiratory Tract Infections",an antibiotic,FDA EPC + MED-RT (NLM RxClass)
+mersa,vancomycin,,Glycopeptide Antibacterial,,,7,"Diarrhea; Endocarditis, Bacterial; Enterocolitis, Pseudomembranous; Meningitis, Pneumococcal; Neutropenia; Postoperative Complications; Staphylococcal Infections",an antibiotic,FDA EPC + MED-RT (NLM RxClass)
+metformin,metformin,(a diabetes medicine),Biguanide,,,1,"Diabetes Mellitus, Type 2",a diabetes medicine,FDA EPC + MED-RT (NLM RxClass)
+metoclopramide,metoclopramide,(an anti-nausea medicine),Dopamine-2 Receptor Antagonist,,,3,Gastroesophageal Reflux; Gastroparesis; Postoperative Nausea and Vomiting,an anti-nausea medicine that speeds stomach emptying,FDA EPC + MED-RT (NLM RxClass)
+metoprolol,metoprolol,(a heart and blood pressure medicine),beta-Adrenergic Blocker,,,9,"Angina Pectoris; Atrial Fibrillation; Atrial Flutter; Heart Failure; Hypertension; Myocardial Infarction; Tachycardia, Supraventricular; Tachycardia, Ventricular; Ventricular Fibrillation",a medicine that slows the heart and lowers blood pressure,FDA EPC + MED-RT (NLM RxClass)
+metronidazole,metronidazole,(an antibiotic),Nitroimidazole Antimicrobial,,,14,"Abscess; Amebiasis; Bacteroides Infections; Endocarditis, Bacterial; Enterocolitis, Pseudomembranous; Giardiasis; Helicobacter Infections; Meningitis, Bacterial; Rosacea; Sepsis; Surgical Wound Infection; Trichomonas Infections",an antibiotic,FDA EPC + MED-RT (NLM RxClass)
+midazolam,midazolam,(a sedative),Benzodiazepine,,,3,Anxiety Disorders; Psychomotor Agitation; Status Epilepticus,a sedative,FDA EPC + MED-RT (NLM RxClass)
+moxifloxacin,moxifloxacin,(an antibiotic),Fluoroquinolone Antibacterial,,,16,"Bacteroides Infections; Bronchitis; Cystitis; Escherichia coli Infections; Gonorrhea; Haemophilus Infections; Klebsiella Infections; Pneumonia, Bacterial; Proteus Infections; Pseudomonas Infections; Pyelonephritis; Salmonella Infections",an antibiotic,FDA EPC + MED-RT (NLM RxClass)
+mrod,,medicine resident doctor on duty,,,,0,,,not found: hand-write
+mupirocin,mupirocin,(an antibiotic ointment),RNA Synthetase Inhibitor Antibacterial,,,1,Impetigo,an antibiotic,FDA EPC + MED-RT (NLM RxClass)
+n-acetylcysteine,acetylcysteine,,Antidote; Antidote for Acetaminophen Overdose; Mucolytic,yes,,11,"Amyloidosis; Bronchiectasis; Bronchitis; Cystic Fibrosis; Drug-Related Side Effects and Adverse Reactions; Kidney Tubular Necrosis, Acute; Pneumonia; Poisoning; Postoperative Complications; Pulmonary Emphysema; Respiratory Distress Syndrome",a mucus-thinning medicine,FDA EPC + MED-RT (NLM RxClass)
+nac,acetylcysteine,N-acetylcysteine,Antidote; Antidote for Acetaminophen Overdose; Mucolytic,yes,,11,"Amyloidosis; Bronchiectasis; Bronchitis; Cystic Fibrosis; Drug-Related Side Effects and Adverse Reactions; Kidney Tubular Necrosis, Acute; Pneumonia; Poisoning; Postoperative Complications; Pulmonary Emphysema; Respiratory Distress Syndrome",a mucus-thinning medicine,FDA EPC + MED-RT (NLM RxClass)
+nahco3,sodium bicarbonate,"sodium bicarbonate (NaHCO3, a medicine that corrects acid in the blood)",,,,8,"Acidosis, Renal Tubular; Drug Overdose; Drug-Related Side Effects and Adverse Reactions; Dyspepsia; Gastroesophageal Reflux; Heart Arrest; Heartburn; Hyperkalemia",,FDA EPC + MED-RT (NLM RxClass)
+nasathera,phenylpropanolamine/acetaminophen,,,,,8,"Common Cold; Fever; Obesity; Pain; Rhinitis; Rhinitis, Allergic, Perennial; Rhinitis, Vasomotor; Urinary Incontinence",,FDA EPC + MED-RT (NLM RxClass)
+neb,,nebulization (medicine breathed in as a mist),,,,0,,,not found: hand-write
+neuroaid,,,,,,0,,,not found: hand-write
+nicardipine,nicardipine,(a blood pressure medicine),Dihydropyridine Calcium Channel Blocker,,,3,"Angina Pectoris, Variant; Angina, Stable; Hypertension",a medicine that relaxes blood vessels,FDA EPC + MED-RT (NLM RxClass)
+nimodipine,nimodipine,(a medicine that keeps brain blood vessels from narrowing),Dihydropyridine Calcium Channel Blocker,,,1,Subarachnoid Hemorrhage,a medicine that relaxes blood vessels,FDA EPC + MED-RT (NLM RxClass)
+norepinephrine,norepinephrine,(a medicine that raises blood pressure),Catecholamine,,,2,Hypotension; Shock,a medicine that supports the heartbeat and blood pressure,FDA EPC + MED-RT (NLM RxClass)
+norkenz,norepinephrine,,Catecholamine,,,2,Hypotension; Shock,a medicine that supports the heartbeat and blood pressure,FDA EPC + MED-RT (NLM RxClass)
+nsaids,,anti-inflammatory pain medicines (NSAIDs),,,,0,,,not found: hand-write
+octreotide,octreotide,(a medicine that reduces digestive secretions),Somatostatin Analog,,,5,Acromegaly; Adenoma; Diarrhea; Pancreatic Neoplasms; Pituitary Neoplasms,a medicine that reduces gut secretions and blood flow to the gut,FDA EPC + MED-RT (NLM RxClass)
+omeprazole,omeprazole,(a stomach acid reducer),Proton Pump Inhibitor,,,7,Duodenal Ulcer; Esophagitis; Gastroesophageal Reflux; Heartburn; Helicobacter Infections; Stomach Ulcer; Zollinger-Ellison Syndrome,a stomach acid reducer,FDA EPC + MED-RT (NLM RxClass)
+ondansetron,ondansetron,(an anti-vomiting medicine),Serotonin-3 Receptor Antagonist,,,2,Alcoholism; Postoperative Nausea and Vomiting,an anti-vomiting medicine,FDA EPC + MED-RT (NLM RxClass)
+oxycodone,oxycodone,(a strong pain medicine),Opioid Agonist,,,1,Postoperative Pain,a strong pain medicine,FDA EPC + MED-RT (NLM RxClass)
+pantopraz,pantoprazole,,Proton Pump Inhibitor,,,5,Esophagitis; Gastroesophageal Reflux; Heartburn; Helicobacter Infections; Zollinger-Ellison Syndrome,a stomach acid reducer,FDA EPC + MED-RT (NLM RxClass)
+pantoprazole,pantoprazole,(a stomach acid reducer),Proton Pump Inhibitor,,,5,Esophagitis; Gastroesophageal Reflux; Heartburn; Helicobacter Infections; Zollinger-Ellison Syndrome,a stomach acid reducer,FDA EPC + MED-RT (NLM RxClass)
+paracetamol,acetaminophen,,,,,2,Fever; Pain,,FDA EPC + MED-RT (NLM RxClass)
+parcetol,acetaminophen,,,,,2,Fever; Pain,,FDA EPC + MED-RT (NLM RxClass)
+patch,,,,,,0,,,not found: hand-write
+piperacillin-tazobactam,piperacillin-tazobactam,,Penicillin-class Antibacterial; beta Lactamase Inhibitor,yes,,11,"Escherichia coli Infections; Intraabdominal Infections; Pelvic Infection; Pneumonia; Proteus Infections; Pseudomonas Infections; Sepsis; Skin Diseases, Infectious; Soft Tissue Infections; Streptococcal Infections; Urinary Tract Infections",an antibiotic,FDA EPC + MED-RT (NLM RxClass)
+plain,,,,,,0,,,not found: hand-write
+pregabalin,pregabalin,(a nerve pain medicine),,,,4,"Fibromyalgia; Neuralgia, Postherpetic; Seizures; Spinal Cord Injuries",,FDA EPC + MED-RT (NLM RxClass)
+pregaballin,pregabalin,,,,,4,"Fibromyalgia; Neuralgia, Postherpetic; Seizures; Spinal Cord Injuries",,FDA EPC + MED-RT (NLM RxClass)
+prosec,omeprazole,,Proton Pump Inhibitor,,,7,Duodenal Ulcer; Esophagitis; Gastroesophageal Reflux; Heartburn; Helicobacter Infections; Stomach Ulcer; Zollinger-Ellison Syndrome,a stomach acid reducer,FDA EPC + MED-RT (NLM RxClass)
+pulmodual,albuterol/ipratropium,,Anticholinergic; beta2-Adrenergic Agonist,,,7,"Asthma; Asthma, Exercise-Induced; Bronchial Spasm; Bronchitis; Pulmonary Emphysema; Rhinitis, Allergic, Perennial; Rhinitis, Vasomotor",an airway-relaxing medicine,FDA EPC + MED-RT (NLM RxClass)
+quetiapine,quetiapine,(an antipsychotic medicine),Atypical Antipsychotic,,,5,Autistic Disorder; Bipolar Disorder; Major Depressive Disorder; Psychotic Disorders; Schizophrenia,a calming medicine (antipsychotic),FDA EPC + MED-RT (NLM RxClass)
+ranitidine,ranitidine,(a stomach acid reducer),Histamine-2 Receptor Antagonist,,,6,"Duodenal Ulcer; Esophagitis, Peptic; Gastroesophageal Reflux; Gastrointestinal Hemorrhage; Stomach Ulcer; Zollinger-Ellison Syndrome",a stomach acid reducer,FDA EPC + MED-RT (NLM RxClass)
+ranolazine,ranolazine,,Anti-anginal,,,1,Angina Pectoris,a chest pain medicine,FDA EPC + MED-RT (NLM RxClass)
+rebamipide,,,,,,0,,,not found: hand-write
+regular insulin,,,,,,0,,,not found: hand-write
+ri,,regular insulin,,,,0,,,not found: hand-write
+risperidone,risperidone,(an antipsychotic medicine),Atypical Antipsychotic,,,5,Autistic Disorder; Bipolar Disorder; Dementia; Schizophrenia; Tourette Syndrome,a calming medicine (antipsychotic),FDA EPC + MED-RT (NLM RxClass)
+rosuvastatin,rosuvastatin,(a cholesterol medicine),HMG-CoA Reductase Inhibitor,,,4,Coronary Artery Disease; Hypercholesterolemia; Hyperlipoproteinemias; Hypertriglyceridemia,a cholesterol medicine,FDA EPC + MED-RT (NLM RxClass)
+salbutamol,albuterol,(an airway-opening medicine),beta2-Adrenergic Agonist,,,3,"Asthma; Asthma, Exercise-Induced; Bronchial Spasm",an airway-relaxing medicine,FDA EPC + MED-RT (NLM RxClass)
+secure,,,,,,0,,,not found: hand-write
+senokot,senokot,(a laxative),,,,2,Colic; Constipation,,FDA EPC + MED-RT (NLM RxClass)
+silver sulfadiazine,silver sulfadiazine,(a burn and wound cream),Sulfonamide Antibacterial,,,1,Wound Infection,an antibiotic,FDA EPC + MED-RT (NLM RxClass)
+sodium bicarbonate,sodium bicarbonate,(a medicine that corrects acid in the blood),,,,8,"Acidosis, Renal Tubular; Drug Overdose; Drug-Related Side Effects and Adverse Reactions; Dyspepsia; Gastroesophageal Reflux; Heart Arrest; Heartburn; Hyperkalemia",,FDA EPC + MED-RT (NLM RxClass)
+solution,,,,,,0,,,not found: hand-write
+spironolactone,spironolactone,,Aldosterone Antagonist,,,7,Ascites; Edema; Heart Failure; Hirsutism; Hyperaldosteronism; Hypertension; Hypokalemia,a water pill that keeps potassium,FDA EPC + MED-RT (NLM RxClass)
+start,,,,,,0,,,not found: hand-write
+sucrose,,,,,,0,,,not found: hand-write
+sulfate,,,,,,0,,,not found: hand-write
+suppository,,(medicine inserted into the rectum),,,,0,,,not found: hand-write
+tapimycin,piperacillin/tazobactam,,Penicillin-class Antibacterial; beta Lactamase Inhibitor,,,11,"Escherichia coli Infections; Intraabdominal Infections; Pelvic Infection; Pneumonia; Proteus Infections; Pseudomonas Infections; Sepsis; Skin Diseases, Infectious; Soft Tissue Infections; Streptococcal Infections; Urinary Tract Infections",an antibiotic,FDA EPC + MED-RT (NLM RxClass)
+tazobactam,tazobactam,,beta Lactamase Inhibitor,,,0,,,FDA EPC + MED-RT (NLM RxClass)
+telmisartan,telmisartan,(a blood pressure medicine),Angiotensin 2 Receptor Blocker,,,4,"Diabetic Nephropathies; Heart Failure; Hypertension; Ventricular Dysfunction, Left",a blood pressure medicine,FDA EPC + MED-RT (NLM RxClass)
+than,,,,,,0,,,not found: hand-write
+then,,,,,,0,,,not found: hand-write
+tigecycline,tigecycline,,Tetracycline-class Antibacterial,,,12,"Bacteremia; Bacteroides Infections; Clostridium Infections; Escherichia coli Infections; Haemophilus Infections; Intraabdominal Infections; Klebsiella Infections; Legionellosis; Pneumonia, Bacterial; Skin Diseases, Bacterial; Staphylococcal Infections; Streptococcal Infections",an antibiotic,FDA EPC + MED-RT (NLM RxClass)
+tmz,,trimetazidine (a heart medicine for chest pain),,,,0,,,not found: hand-write
+totilac,,,,,,0,,,not found: hand-write
+tracheostomy,,(a breathing tube through the neck),,,,0,,,not found: hand-write
+tramadol,tramadol,(a pain medicine),Opioid Agonist,,,1,Pain,a strong pain medicine,FDA EPC + MED-RT (NLM RxClass)
+tranexamic acid,tranexamic acid,(a medicine that helps stop bleeding),Antifibrinolytic Agent,,,3,"Blood Coagulation Disorders, Inherited; Oral Hemorrhage; Subarachnoid Hemorrhage",a medicine that helps stop bleeding,FDA EPC + MED-RT (NLM RxClass)
+transfuse,,,,,,0,,,not found: hand-write
+transmetil,,,,,,0,,,not found: hand-write
+trimetazidine,,(a heart medicine for chest pain),,,,0,,,not found: hand-write
+udca,ursodiol,"ursodeoxycholic acid (UDCA, a liver and bile medicine)",Bile Acid,,,2,"Cholelithiasis; Liver Cirrhosis, Biliary",a medicine that helps bile flow,FDA EPC + MED-RT (NLM RxClass)
+valsartan,valsartan,,Angiotensin 2 Receptor Blocker,,,4,"Diabetic Nephropathies; Heart Failure; Hypertension; Ventricular Dysfunction, Left",a blood pressure medicine,FDA EPC + MED-RT (NLM RxClass)
+vancomycin,vancomycin,,Glycopeptide Antibacterial,,,7,"Diarrhea; Endocarditis, Bacterial; Enterocolitis, Pseudomembranous; Meningitis, Pneumococcal; Neutropenia; Postoperative Complications; Staphylococcal Infections",an antibiotic,FDA EPC + MED-RT (NLM RxClass)
+vestar,,,,,,0,,,not found: hand-write
+vial,,(small medicine bottle),,,,0,,,not found: hand-write
+zepim,cefepime,,Cephalosporin Antibacterial,,,19,"Acinetobacter Infections; Bacteroides Infections; Bone Diseases, Infectious; Escherichia coli Infections; Fever; Haemophilus Infections; Klebsiella Infections; Neutropenia; Pneumonia, Bacterial; Proteus Infections; Pseudomonas Infections; Pyelonephritis",an antibiotic,FDA EPC + MED-RT (NLM RxClass)
+zynapse,,,,,,0,,,not found: hand-write

@@ -8,6 +8,11 @@ admission date, so Day 1 is each admission's first order date.
 
   python fine_tuning_data/build_dataset.py --dump   # groups.txt for writing/reviewing summaries
   python fine_tuning_data/build_dataset.py          # train.jsonl + eval.jsonl from summaries.json
+  python fine_tuning_data/build_dataset.py --narrative   # same, from summaries_narrative.json
+
+The examples are built from groups.txt, not the workbook: groups.txt also holds
+held-out days added by hand that the workbook does not have. --dump rewrites
+the workbook's groups and keeps those hand-added ones.
 
 extra_summaries.json adds partial-day training examples: '<group_id>@N' is the
 first N orders of that day, as when a physician generates a summary mid-day.
@@ -30,11 +35,15 @@ sys.path.insert(0, str(HERE.parent / "ai_service"))
 from ollama_client import _build_group_id, _day_label, build_prompt  # noqa: E402
 # Held-out admissions and summary checks live in the batch test, so training data
 # and the evaluation of trained models use the same split and the same rules.
-from batch_test import EVAL_ADMISSIONS, check, numbers_in  # noqa: E402
+from batch_test import EVAL_ADMISSIONS, check, load_groups, numbers_in, order_terms, terms  # noqa: E402
+from abbreviations import FULL_WORDS, TERMS, expand  # noqa: E402
 
 XLSX = HERE / "1000 DOCTORS ORDERS.xlsx"
-SUMMARIES = HERE / "summaries.json"  # { group_id: reference summary }
-EXTRA = HERE / "extra_summaries.json"  # { summaries: { "<group_id>@N": summary } }
+GROUPS = HERE / "groups.txt"
+# --narrative: the rewritten (spelled-out, narrative) summaries instead of the approved originals.
+STYLE = "_narrative" if "--narrative" in sys.argv else ""
+SUMMARIES = HERE / f"summaries{STYLE}.json"  # { group_id: reference summary }
+EXTRA = HERE / f"extra_summaries{STYLE}.json"  # { summaries: { "<group_id>@N": summary } }
 
 M = "{http://schemas.openxmlformats.org/spreadsheetml/2006/main}"
 
@@ -83,6 +92,19 @@ def build_groups(rows):
     return groups
 
 
+def groups_from_txt():
+    """groups.txt as build_groups' records (Day 1 = the header's day count back)."""
+    groups = []
+    for g in load_groups(GROUPS):
+        day = datetime.fromisoformat(g["date"]).date()
+        groups.append({
+            "group_id": g["group_id"], "admissionId": g["admission_id"], "day": g["day"], "date": g["date"],
+            "label": _day_label(g["admission_id"], day, day - timedelta(days=g["day"] - 1)),
+            "texts": g["orders"], "orders": number_orders(g["orders"]),
+        })
+    return groups
+
+
 def number_orders(texts):
     """Same numbering as the batch endpoint: a lone order is sent as-is."""
     return texts[0] if len(texts) == 1 else "\n".join(f"{i}. {t}" for i, t in enumerate(texts, 1))
@@ -105,15 +127,47 @@ def lint(group, summary):
     return fails, warns
 
 
-def main():
-    groups = build_groups(read_rows(XLSX))
+def lint_rewrite(original, rewrite, orders, vocab):
+    """A narrative rewrite must say what the approved summary says, in full words.
 
+    -> (hard failures, words that are in neither the approved summary nor the
+    orders, for a person to read: an added reason or condition shows up there).
+    Compared with the approved summary after the same code expansion, so
+    "complete blood count" for "CBC" is not a change.
+    """
+    fails, base = [], expand(original)[0]
+    lost = sorted(numbers_in(base) - numbers_in(rewrite))
+    if lost:
+        fails.append("numbers of the approved summary left out: " + ", ".join(f"{n:g}" for n in lost))
+    gone = sorted(terms(base) & vocab - terms(rewrite))
+    if gone:
+        fails.append("order terms of the approved summary left out: " + ", ".join(gone))
+    plain = rewrite
+    # "electrocardiogram (ECG)" keeps ECG on purpose; longest first, so "oxygen"
+    # does not break up "fraction of inspired oxygen (FiO2)".
+    for meaning in sorted((m for _, _, m in TERMS if m), key=len, reverse=True):
+        plain = re.sub(re.escape(meaning), " ", plain, flags=re.IGNORECASE)  # "Intravenous (IV) fluid" opens a sentence
+    # Grouped wording is explained too: "(aspartate transaminase, SGOT)", "troponin I and CK-MB (heart damage blood tests)".
+    for _ in range(2):  # nested brackets
+        plain = re.sub(r"[\w-]+ \([^()]*\)|\([^()]*\)", " ", plain)
+    left = sorted({term for term, pattern, meaning in TERMS if meaning and term not in FULL_WORDS and pattern.search(plain)})
+    if left:
+        fails.append("listed abbreviations left: " + ", ".join(left))
+    return fails, sorted(terms(rewrite) - terms(base) - terms(expand(orders)[0]))
+
+
+def main():
     if "--dump" in sys.argv:
-        with open(HERE / "groups.txt", "w", encoding="utf-8") as f:
-            for g in groups:
+        groups = build_groups(read_rows(XLSX))
+        known = {g["group_id"] for g in groups}
+        added = [g for g in groups_from_txt() if g["group_id"] not in known] if GROUPS.exists() else []
+        with open(GROUPS, "w", encoding="utf-8") as f:
+            for g in groups + added:
                 f.write(f"### {g['group_id']} | {g['label']}\n{g['orders']}\n\n")
-        print(f"wrote {len(groups)} groups to groups.txt")
+        print(f"wrote {len(groups)} groups to groups.txt, kept {len(added)} added by hand")
         return
+
+    groups = groups_from_txt()
 
     summaries = json.loads(SUMMARIES.read_text(encoding="utf-8"))
     missing = [g["group_id"] for g in groups if g["group_id"] not in summaries]
@@ -134,6 +188,12 @@ def main():
             sys.exit(f"{EXTRA.name}: {key} is from a held-out admission; that would leak eval data")
         examples.append((partial_day(by_id[group_id], int(n)), summary))
 
+    originals, vocab = {}, set()
+    if STYLE:  # every rewrite is checked against the approved summary it rewrites
+        originals = {**json.loads((HERE / "summaries.json").read_text(encoding="utf-8")),
+                     **json.loads((HERE / "extra_summaries.json").read_text(encoding="utf-8"))["summaries"]}
+        vocab = order_terms([{"orders": [expand(t)[0] for t in g["texts"]]} for g in groups])
+
     failed, long_days = [], 0
     counts = {"train": 0, "eval": 0}
     with open(HERE / "train.jsonl", "w", encoding="utf-8") as train, \
@@ -147,6 +207,11 @@ def main():
                 else:
                     print(f"WARN {g['group_id']}: {problem}")
             failed += [f"{g['group_id']}: {problem}" for problem in fails]
+            if STYLE:
+                fails, new = lint_rewrite(originals[g["group_id"]], summary, g["orders"], vocab)
+                failed += [f"{g['group_id']}: {problem}" for problem in fails]
+                if new:
+                    print(f"NEW {g['group_id']}: {', '.join(new)}")
             split = "eval" if g["admissionId"] in EVAL_ADMISSIONS else "train"
             record = {
                 "meta": {"group_id": g["group_id"], "label": g["label"], "orders": len(g["texts"])},

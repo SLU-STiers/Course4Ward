@@ -1,0 +1,1557 @@
+{
+ "3": {},
+ "ace inhibitors": {},
+ "ace inhibitors/arbs": {},
+ "acetaminophen": {
+  "epc": [],
+  "treats": [
+   "Fever",
+   "Pain"
+  ]
+ },
+ "acetylcysteine": {
+  "epc": [
+   "Antidote",
+   "Antidote for Acetaminophen Overdose",
+   "Mucolytic"
+  ],
+  "treats": [
+   "Amyloidosis",
+   "Bronchiectasis",
+   "Bronchitis",
+   "Cystic Fibrosis",
+   "Drug-Related Side Effects and Adverse Reactions",
+   "Kidney Tubular Necrosis, Acute",
+   "Pneumonia",
+   "Poisoning",
+   "Postoperative Complications",
+   "Pulmonary Emphysema",
+   "Respiratory Distress Syndrome"
+  ]
+ },
+ "acid": {},
+ "acid ethyl esters": {},
+ "acids": {},
+ "adenosine": {
+  "epc": [
+   "Adenosine Receptor Agonist"
+  ],
+  "treats": [
+   "Nutritional and Metabolic Diseases",
+   "Tachycardia, Atrioventricular Nodal Reentry",
+   "Tachycardia, Paroxysmal",
+   "Wolff-Parkinson-White Syndrome"
+  ]
+ },
+ "albumin": {},
+ "albumin human": {},
+ "albuterol": {
+  "epc": [
+   "beta2-Adrenergic Agonist"
+  ],
+  "treats": [
+   "Asthma",
+   "Asthma, Exercise-Induced",
+   "Bronchial Spasm"
+  ]
+ },
+ "albuterol/ipratropium": {
+  "epc": [
+   "Anticholinergic",
+   "beta2-Adrenergic Agonist"
+  ],
+  "treats": [
+   "Asthma",
+   "Asthma, Exercise-Induced",
+   "Bronchial Spasm",
+   "Bronchitis",
+   "Pulmonary Emphysema",
+   "Rhinitis, Allergic, Perennial",
+   "Rhinitis, Vasomotor"
+  ]
+ },
+ "alprazolam": {
+  "epc": [
+   "Benzodiazepine"
+  ],
+  "treats": [
+   "Agoraphobia",
+   "Depressive Disorder",
+   "Panic Disorder"
+  ]
+ },
+ "ambroxol": {},
+ "amiodarone": {
+  "epc": [
+   "Antiarrhythmic"
+  ],
+  "treats": [
+   "Tachycardia, Supraventricular",
+   "Ventricular Fibrillation"
+  ]
+ },
+ "amlodipine": {
+  "epc": [
+   "Calcium Channel Blocker",
+   "Dihydropyridine Calcium Channel Blocker"
+  ],
+  "treats": [
+   "Angina Pectoris, Variant",
+   "Coronary Artery Disease",
+   "Hypertension"
+  ]
+ },
+ "ampicillin": {
+  "epc": [
+   "Penicillin-class Antibacterial"
+  ],
+  "treats": [
+   "Actinomycosis",
+   "Bites, Human",
+   "Dysentery, Bacillary",
+   "Endocarditis, Bacterial",
+   "Escherichia coli Infections",
+   "Gonorrhea",
+   "Haemophilus Infections",
+   "Klebsiella Infections",
+   "Listeriosis",
+   "Meningitis, Bacterial",
+   "Meningococcal Infections",
+   "Pneumococcal Infections",
+   "Pregnancy Complications, Infectious",
+   "Respiratory Tract Infections",
+   "Salmonella Infections",
+   "Skin Diseases, Bacterial",
+   "Soft Tissue Infections",
+   "Staphylococcal Infections",
+   "Surgical Wound Infection",
+   "Urinary Tract Infections"
+  ]
+ },
+ "ampicillin-sulbactam": {
+  "epc": [
+   "Penicillin-class Antibacterial",
+   "beta Lactamase Inhibitor"
+  ],
+  "treats": [
+   "Acinetobacter Infections",
+   "Actinomycosis",
+   "Bites, Human",
+   "Dysentery, Bacillary",
+   "Endocarditis, Bacterial",
+   "Escherichia coli Infections",
+   "Gonorrhea",
+   "Haemophilus Infections",
+   "Intraabdominal Infections",
+   "Klebsiella Infections",
+   "Listeriosis",
+   "Meningitis, Bacterial",
+   "Meningococcal Infections",
+   "Pneumococcal Infections",
+   "Pregnancy Complications, Infectious",
+   "Proteus Infections",
+   "Respiratory Tract Infections",
+   "Salmonella Infections",
+   "Skin Diseases, Bacterial",
+   "Soft Tissue Infections",
+   "Staphylococcal Infections",
+   "Surgical Wound Infection",
+   "Urinary Tract Infections"
+  ]
+ },
+ "another": {},
+ "arbs": {},
+ "aspart": {},
+ "aspirin": {
+  "epc": [
+   "Nonsteroidal Anti-inflammatory Drug",
+   "Platelet Aggregation Inhibitor"
+  ],
+  "treats": [
+   "Arthritis, Rheumatoid",
+   "Cerebral Infarction",
+   "Fever",
+   "Gout",
+   "Inflammation",
+   "Ischemic Attack, Transient",
+   "Myocardial Infarction",
+   "Osteoarthritis",
+   "Pain",
+   "Pre-Eclampsia",
+   "Rheumatic Fever"
+  ]
+ },
+ "atorvastatin": {
+  "epc": [
+   "HMG-CoA Reductase Inhibitor"
+  ],
+  "treats": [
+   "Coronary Artery Disease",
+   "Hypercholesterolemia",
+   "Hyperlipoproteinemias",
+   "Hypertriglyceridemia"
+  ]
+ },
+ "avibactam": {
+  "epc": [
+   "beta Lactamase Inhibitor"
+  ],
+  "treats": [
+   "Escherichia coli Infections",
+   "Intraabdominal Infections",
+   "Klebsiella Infections",
+   "Proteus Infections",
+   "Pseudomonas Infections"
+  ]
+ },
+ "avibactum": {},
+ "azithromycin": {
+  "epc": [
+   "Macrolide Antimicrobial"
+  ],
+  "treats": [
+   "Bacterial Infections",
+   "Chlamydia Infections",
+   "Endocarditis, Bacterial",
+   "Haemophilus Infections",
+   "Mycobacterium Infections, Nontuberculous",
+   "Neisseriaceae Infections",
+   "Otitis Media",
+   "Pneumonia, Mycoplasma",
+   "Protozoan Infections",
+   "Skin Diseases, Infectious",
+   "Staphylococcal Infections",
+   "Streptococcal Infections",
+   "Tonsillitis",
+   "Urethritis"
+  ]
+ },
+ "baclofen": {
+  "epc": [
+   "gamma-Aminobutyric Acid-ergic Agonist"
+  ],
+  "treats": [
+   "Cerebral Palsy",
+   "Hiccup",
+   "Huntington Disease",
+   "Intractable Pain",
+   "Multiple Sclerosis",
+   "Muscle Spasticity",
+   "Myelitis, Transverse",
+   "Spinal Cord Injuries",
+   "Spinal Cord Ischemia",
+   "Spinal Cord Neoplasms",
+   "Spondylolysis",
+   "Trigeminal Neuralgia",
+   "Urinary Bladder, Neurogenic"
+  ]
+ },
+ "bicarbonate": {},
+ "bisoprolol": {
+  "epc": [
+   "beta-Adrenergic Blocker"
+  ],
+  "treats": [
+   "Angina Pectoris",
+   "Heart Failure",
+   "Hypertension",
+   "Myocardial Infarction",
+   "Tachycardia, Supraventricular"
+  ]
+ },
+ "calcium gluconate": {
+  "epc": [],
+  "treats": [
+   "Heart Arrest",
+   "Hyperkalemia",
+   "Hypocalcemia",
+   "Osteoporosis",
+   "Osteoporosis, Postmenopausal",
+   "Spider Bites",
+   "Tetany"
+  ]
+ },
+ "carbidopa": {
+  "epc": [
+   "Aromatic Amino Acid Decarboxylation Inhibitor"
+  ],
+  "treats": [
+   "Parkinson Disease"
+  ]
+ },
+ "carvedilol": {
+  "epc": [
+   "alpha-Adrenergic Blocker",
+   "beta-Adrenergic Blocker"
+  ],
+  "treats": [
+   "Angina Pectoris",
+   "Heart Failure",
+   "Hypertension",
+   "Myocardial Infarction"
+  ]
+ },
+ "cbg": {},
+ "cefazolin": {
+  "epc": [
+   "Cephalosporin Antibacterial"
+  ],
+  "treats": [
+   "Bites, Human",
+   "Endocarditis, Bacterial",
+   "Escherichia coli Infections",
+   "Klebsiella Infections",
+   "Pneumonia, Bacterial",
+   "Proteus Infections",
+   "Skin Diseases, Bacterial",
+   "Soft Tissue Infections",
+   "Staphylococcal Infections",
+   "Streptococcal Infections",
+   "Surgical Wound Infection",
+   "Urinary Tract Infections"
+  ]
+ },
+ "cefepime": {
+  "epc": [
+   "Cephalosporin Antibacterial"
+  ],
+  "treats": [
+   "Acinetobacter Infections",
+   "Bacteroides Infections",
+   "Bone Diseases, Infectious",
+   "Escherichia coli Infections",
+   "Fever",
+   "Haemophilus Infections",
+   "Klebsiella Infections",
+   "Neutropenia",
+   "Pneumonia, Bacterial",
+   "Proteus Infections",
+   "Pseudomonas Infections",
+   "Pyelonephritis",
+   "Sepsis",
+   "Serratia Infections",
+   "Skin Diseases, Bacterial",
+   "Soft Tissue Infections",
+   "Staphylococcal Infections",
+   "Streptococcal Infections",
+   "Urinary Tract Infections"
+  ]
+ },
+ "ceftazidime": {
+  "epc": [
+   "Cephalosporin Antibacterial"
+  ],
+  "treats": [
+   "Acinetobacter Infections",
+   "Bone Diseases, Infectious",
+   "Escherichia coli Infections",
+   "Fever",
+   "Haemophilus Infections",
+   "Klebsiella Infections",
+   "Meningitis, Bacterial",
+   "Neutropenia",
+   "Pneumonia, Bacterial",
+   "Proteus Infections",
+   "Pseudomonas Infections",
+   "Sepsis",
+   "Serratia Infections",
+   "Skin Diseases, Bacterial",
+   "Soft Tissue Infections",
+   "Staphylococcal Infections",
+   "Streptococcal Infections",
+   "Urinary Tract Infections"
+  ]
+ },
+ "ceftriaxone": {
+  "epc": [
+   "Cephalosporin Antibacterial"
+  ],
+  "treats": [
+   "Acinetobacter Infections",
+   "Bacteroidaceae Infections",
+   "Bone Diseases, Infectious",
+   "Chancroid",
+   "Clostridium Infections",
+   "Enteritis",
+   "Epididymitis",
+   "Escherichia coli Infections",
+   "Gonorrhea",
+   "Klebsiella Infections",
+   "Lyme Disease",
+   "Meningitis, Bacterial",
+   "Otitis Media",
+   "Pelvic Infection",
+   "Peritonitis",
+   "Pneumonia, Bacterial",
+   "Proctocolitis",
+   "Proteus Infections",
+   "Pseudomonas Infections",
+   "Salmonella Infections",
+   "Sepsis",
+   "Serratia Infections",
+   "Skin Diseases, Bacterial",
+   "Soft Tissue Infections",
+   "Staphylococcal Infections",
+   "Streptococcal Infections",
+   "Surgical Wound Infection",
+   "Urinary Tract Infections"
+  ]
+ },
+ "cefuroxime": {
+  "epc": [
+   "Cephalosporin Antibacterial"
+  ],
+  "treats": [
+   "Bone Diseases, Infectious",
+   "Escherichia coli Infections",
+   "Gonorrhea",
+   "Haemophilus Infections",
+   "Impetigo",
+   "Klebsiella Infections",
+   "Lyme Disease",
+   "Meningitis, Bacterial",
+   "Pharyngitis",
+   "Pneumonia, Bacterial",
+   "Proteus Infections",
+   "Sepsis",
+   "Sinusitis",
+   "Soft Tissue Infections",
+   "Surgical Wound Infection",
+   "Urinary Tract Infections"
+  ]
+ },
+ "celecoxib": {
+  "epc": [
+   "Nonsteroidal Anti-inflammatory Drug"
+  ],
+  "treats": [
+   "Adenomatous Polyposis Coli",
+   "Arthritis, Rheumatoid",
+   "Dysmenorrhea",
+   "Osteoarthritis",
+   "Spondylitis, Ankylosing"
+  ]
+ },
+ "citicoline": {},
+ "clindamycin": {
+  "epc": [
+   "Lincosamide Antibacterial"
+  ],
+  "treats": [
+   "Acne Vulgaris",
+   "Actinomycetales Infections",
+   "Bacteroides Infections",
+   "Endocarditis, Bacterial",
+   "Pneumonia, Pneumocystis",
+   "Staphylococcal Infections",
+   "Streptococcal Infections",
+   "Toxoplasmosis",
+   "Vaginosis, Bacterial"
+  ]
+ },
+ "clonidine": {
+  "epc": [
+   "Central alpha-2 Adrenergic Agonist"
+  ],
+  "treats": [
+   "Alcohol-Induced Disorders, Nervous System",
+   "Attention Deficit Disorder with Hyperactivity",
+   "Diarrhea",
+   "Dysmenorrhea",
+   "Glaucoma",
+   "Hot Flashes",
+   "Hypertension",
+   "Intractable Pain",
+   "Muscle Spasticity",
+   "Opioid-Related Disorders",
+   "Sialorrhea",
+   "Substance Withdrawal Syndrome",
+   "Tourette Syndrome"
+  ]
+ },
+ "clopidogrel": {
+  "epc": [
+   "P2Y12 Platelet Inhibitor"
+  ],
+  "treats": [
+   "Cerebral Infarction",
+   "Coronary Thrombosis",
+   "Myocardial Infarction"
+  ]
+ },
+ "co": {},
+ "co-typed": {},
+ "concentrate": {},
+ "craniotomy": {},
+ "cs": {},
+ "dapagliflozin": {
+  "epc": [
+   "Sodium-Glucose Cotransporter 2 Inhibitor"
+  ],
+  "treats": [
+   "Diabetes Mellitus, Type 2",
+   "Heart Failure"
+  ]
+ },
+ "dexamethasone": {
+  "epc": [
+   "Corticosteroid"
+  ],
+  "treats": [
+   "Addison Disease",
+   "Asthma",
+   "Brain Edema",
+   "Bursitis",
+   "Colitis, Ulcerative",
+   "Collagen Diseases",
+   "Dermatitis Herpetiformis",
+   "Hypercalcemia",
+   "Iritis",
+   "Keratitis",
+   "Leukemia",
+   "Lupus Erythematosus, Systemic",
+   "Mycosis Fungoides",
+   "Nasal Polyps",
+   "Nausea",
+   "Pemphigus",
+   "Purpura, Thrombocytopenic, Idiopathic",
+   "Rheumatic Diseases",
+   "Rhinitis, Allergic, Perennial",
+   "Sarcoidosis",
+   "Shock, Septic",
+   "Spondylitis, Ankylosing",
+   "Thyroiditis",
+   "Tuberculosis, Pulmonary",
+   "Vomiting"
+  ]
+ },
+ "dha": {},
+ "diazepam": {
+  "epc": [
+   "Benzodiazepine"
+  ],
+  "treats": [
+   "Alcohol Withdrawal Delirium",
+   "Muscle Spasticity",
+   "Panic Disorder",
+   "Status Epilepticus"
+  ]
+ },
+ "dibencozide": {},
+ "dinitrate": {},
+ "diphenhydramine": {
+  "epc": [
+   "Histamine-1 Receptor Antagonist"
+  ],
+  "treats": [
+   "Anxiety Disorders",
+   "Motion Sickness",
+   "Nausea",
+   "Rhinitis, Allergic, Perennial",
+   "Sleep Initiation and Maintenance Disorders",
+   "Sneezing",
+   "Urticaria"
+  ]
+ },
+ "dobutamine": {
+  "epc": [
+   "beta-Adrenergic Agonist"
+  ],
+  "treats": [
+   "Cardiac Output, Low"
+  ]
+ },
+ "drip": {},
+ "dulcolax": {
+  "epc": [
+   "Stimulant Laxative"
+  ],
+  "treats": [
+   "Constipation"
+  ]
+ },
+ "edaravone": {
+  "epc": [],
+  "treats": [
+   "Amyotrophic Lateral Sclerosis"
+  ]
+ },
+ "empagliflozin": {
+  "epc": [
+   "Sodium-Glucose Cotransporter 2 Inhibitor"
+  ],
+  "treats": [
+   "Cardiovascular Diseases",
+   "Diabetes Mellitus, Type 2"
+  ]
+ },
+ "empagliflozin/linagliptin": {
+  "epc": [
+   "Dipeptidyl Peptidase 4 Inhibitor",
+   "Sodium-Glucose Cotransporter 2 Inhibitor"
+  ],
+  "treats": [
+   "Cardiovascular Diseases",
+   "Diabetes Mellitus, Type 2"
+  ]
+ },
+ "enoxaparin": {
+  "epc": [
+   "Low Molecular Weight Heparin"
+  ],
+  "treats": [
+   "Angina, Unstable",
+   "Myocardial Infarction",
+   "Postoperative Complications",
+   "Pulmonary Embolism",
+   "Thromboembolism",
+   "Thrombophlebitis",
+   "Venous Thrombosis"
+  ]
+ },
+ "epa": {},
+ "epa-dha": {},
+ "erceflora": {},
+ "esmolol": {
+  "epc": [
+   "beta-Adrenergic Blocker"
+  ],
+  "treats": [
+   "Angina Pectoris",
+   "Heart Failure",
+   "Hypertension",
+   "Myocardial Infarction",
+   "Tachycardia, Supraventricular",
+   "Tachycardia, Ventricular",
+   "Ventricular Fibrillation"
+  ]
+ },
+ "esomeprazole": {
+  "epc": [
+   "Proton Pump Inhibitor"
+  ],
+  "treats": [
+   "Duodenal Ulcer",
+   "Esophagitis",
+   "Gastroesophageal Reflux",
+   "Heartburn",
+   "Helicobacter Infections",
+   "Stomach Ulcer",
+   "Zollinger-Ellison Syndrome"
+  ]
+ },
+ "ethambutol": {
+  "epc": [
+   "Antimycobacterial"
+  ],
+  "treats": [
+   "Mycobacterium Infections, Nontuberculous",
+   "Tuberculosis"
+  ]
+ },
+ "febuxostat": {
+  "epc": [
+   "Xanthine Oxidase Inhibitor"
+  ],
+  "treats": [
+   "Gout"
+  ]
+ },
+ "feeding": {},
+ "fentanyl": {
+  "epc": [
+   "Opioid Agonist"
+  ],
+  "treats": [
+   "Pain"
+  ]
+ },
+ "ferrous sulfate": {
+  "epc": [],
+  "treats": [
+   "Anemia, Iron-Deficiency",
+   "Pregnancy Complications, Hematologic"
+  ]
+ },
+ "feso4": {},
+ "fluconazole": {
+  "epc": [
+   "Azole Antifungal"
+  ],
+  "treats": [
+   "AIDS-Related Opportunistic Infections",
+   "Blastomycosis",
+   "Candidiasis, Chronic Mucocutaneous",
+   "Candidiasis, Oral",
+   "Candidiasis, Vulvovaginal",
+   "Coccidioidomycosis",
+   "Fungemia",
+   "Histoplasmosis",
+   "Meningitis, Cryptococcal",
+   "Pneumonia",
+   "Urinary Tract Infections"
+  ]
+ },
+ "fondaparinux": {
+  "epc": [
+   "Factor Xa Inhibitor"
+  ],
+  "treats": [
+   "Postoperative Complications",
+   "Pulmonary Embolism",
+   "Thromboembolism",
+   "Venous Thrombosis"
+  ]
+ },
+ "forte": {},
+ "furosemide": {
+  "epc": [
+   "Loop Diuretic"
+  ],
+  "treats": [
+   "Acute Kidney Injury",
+   "Ascites",
+   "Edema",
+   "Heart Failure",
+   "Hypertension",
+   "Kidney Failure, Chronic",
+   "Liver Cirrhosis",
+   "Nephrotic Syndrome",
+   "Pulmonary Edema"
+  ]
+ },
+ "gargle": {},
+ "gi solution": {},
+ "give": {},
+ "gliclazide": {},
+ "glimepiride": {
+  "epc": [
+   "Sulfonylurea"
+  ],
+  "treats": [
+   "Diabetes Mellitus, Type 2"
+  ]
+ },
+ "gluconate": {},
+ "hnbb": {},
+ "hrze": {},
+ "hydrochloride": {},
+ "hydrocortisone": {
+  "epc": [
+   "Corticosteroid"
+  ],
+  "treats": [
+   "Adrenal Hyperplasia, Congenital",
+   "Adrenal Insufficiency",
+   "Colitis, Ulcerative",
+   "Dermatitis, Contact",
+   "Facial Dermatoses",
+   "Foot Dermatoses",
+   "Hand Dermatoses",
+   "Hemorrhoids",
+   "Inflammation",
+   "Leg Dermatoses",
+   "Pruritus Ani",
+   "Rheumatic Diseases",
+   "Scalp Dermatoses",
+   "Shock",
+   "Status Asthmaticus"
+  ]
+ },
+ "incorporate": {},
+ "infusion": {},
+ "inhaler": {},
+ "initial": {},
+ "insulin": {},
+ "insulin regular": {},
+ "ipratropium": {
+  "epc": [
+   "Anticholinergic"
+  ],
+  "treats": [
+   "Bronchial Spasm",
+   "Bronchitis",
+   "Pulmonary Emphysema",
+   "Rhinitis, Allergic, Perennial",
+   "Rhinitis, Vasomotor"
+  ]
+ },
+ "isoniazid": {
+  "epc": [
+   "Antimycobacterial"
+  ],
+  "treats": [
+   "Tuberculosis"
+  ]
+ },
+ "isoniazid/rifampin/pyrazinamide/ethambutol": {
+  "epc": [
+   "Antimycobacterial",
+   "Rifamycin Antibacterial"
+  ],
+  "treats": [
+   "AIDS-Related Opportunistic Infections",
+   "Brucellosis",
+   "Haemophilus Infections",
+   "Legionnaires' Disease",
+   "Leprosy",
+   "Meningitis, Bacterial",
+   "Meningitis, Meningococcal",
+   "Mycobacterium Infections, Nontuberculous",
+   "Staphylococcal Infections",
+   "Tuberculosis"
+  ]
+ },
+ "ivabradine": {
+  "epc": [
+   "Hyperpolarization-activated Cyclic Nucleotide-gated Channel Blocker"
+  ],
+  "treats": [
+   "Heart Failure"
+  ]
+ },
+ "jejunostomy": {},
+ "kcl": {},
+ "keltican": {},
+ "ketorolac": {
+  "epc": [
+   "Cyclooxygenase Inhibitor",
+   "Nonsteroidal Anti-inflammatory Drug"
+  ],
+  "treats": [
+   "Conjunctivitis, Allergic",
+   "Inflammation",
+   "Pain",
+   "Photophobia"
+  ]
+ },
+ "labetalol": {
+  "epc": [
+   "beta-Adrenergic Blocker"
+  ],
+  "treats": [
+   "Angina Pectoris",
+   "Heart Failure",
+   "Hypertension, Malignant",
+   "Myocardial Infarction"
+  ]
+ },
+ "lactulose": {
+  "epc": [
+   "Osmotic Laxative"
+  ],
+  "treats": [
+   "Constipation",
+   "Hepatic Encephalopathy"
+  ]
+ },
+ "laparotomy": {},
+ "lepixa": {},
+ "levetiracetam": {
+  "epc": [],
+  "treats": [
+   "Epilepsies, Partial",
+   "Epilepsy, Tonic-Clonic",
+   "Myoclonic Epilepsy, Juvenile"
+  ]
+ },
+ "leviteracetam": {},
+ "levodropropizine": {},
+ "levofloxacin": {
+  "epc": [
+   "Fluoroquinolone Antibacterial"
+  ],
+  "treats": [
+   "Bronchitis",
+   "Chlamydia Infections",
+   "Escherichia coli Infections",
+   "Eye Infections, Bacterial",
+   "Haemophilus Infections",
+   "Klebsiella Infections",
+   "Legionnaires' Disease",
+   "Maxillary Sinusitis",
+   "Mycoplasma Infections",
+   "Pneumonia, Bacterial",
+   "Proteus Infections",
+   "Pseudomonas Infections",
+   "Pyelonephritis",
+   "Salmonella Infections",
+   "Skin Diseases, Bacterial",
+   "Soft Tissue Infections",
+   "Staphylococcal Infections",
+   "Streptococcal Infections",
+   "Tuberculosis, Pulmonary",
+   "Urinary Tract Infections"
+  ]
+ },
+ "lidocaine": {
+  "epc": [
+   "Amide Local Anesthetic",
+   "Antiarrhythmic"
+  ],
+  "treats": [
+   "Burns",
+   "Drug-Related Side Effects and Adverse Reactions",
+   "Esophageal Diseases",
+   "Mouth Diseases",
+   "Myocardial Infarction",
+   "Pain",
+   "Tachycardia, Paroxysmal",
+   "Tachycardia, Ventricular",
+   "Ventricular Dysfunction",
+   "Ventricular Fibrillation",
+   "Ventricular Premature Complexes"
+  ]
+ },
+ "linagliptin": {
+  "epc": [
+   "Dipeptidyl Peptidase 4 Inhibitor"
+  ],
+  "treats": [
+   "Diabetes Mellitus, Type 2"
+  ]
+ },
+ "losartan": {
+  "epc": [
+   "Angiotensin 2 Receptor Blocker"
+  ],
+  "treats": [
+   "Diabetic Nephropathies",
+   "Heart Failure",
+   "Hypertension",
+   "Hypertrophy, Left Ventricular",
+   "Ventricular Dysfunction, Left"
+  ]
+ },
+ "make": {},
+ "mannitol": {
+  "epc": [
+   "Osmotic Diuretic"
+  ],
+  "treats": [
+   "Acute Kidney Injury",
+   "Anuria",
+   "Ascites",
+   "Brain Edema",
+   "Craniocerebral Trauma",
+   "Drug-Related Side Effects and Adverse Reactions",
+   "Edema, Cardiac",
+   "Hyperuricemia",
+   "Ocular Hypertension",
+   "Oliguria",
+   "Postoperative Complications",
+   "Prostatic Diseases",
+   "Pulmonary Edema"
+  ]
+ },
+ "medroxyprogesterone": {
+  "epc": [
+   "Progestin"
+  ],
+  "treats": [
+   "Amenorrhea",
+   "Breast Neoplasms",
+   "Carcinoma, Renal Cell",
+   "Endometrial Hyperplasia",
+   "Endometrial Neoplasms",
+   "Hypoventilation",
+   "Pregnancy",
+   "Uterine Hemorrhage"
+  ]
+ },
+ "meropenem": {
+  "epc": [
+   "Penem Antibacterial"
+  ],
+  "treats": [
+   "Appendicitis",
+   "Bacteroides Infections",
+   "Escherichia coli Infections",
+   "Fever",
+   "Klebsiella Infections",
+   "Meningitis, Haemophilus",
+   "Meningitis, Meningococcal",
+   "Meningitis, Pneumococcal",
+   "Neutropenia",
+   "Peritonitis",
+   "Pseudomonas Infections",
+   "Respiratory Tract Infections",
+   "Soft Tissue Infections",
+   "Urinary Tract Infections"
+  ]
+ },
+ "metformin": {
+  "epc": [
+   "Biguanide"
+  ],
+  "treats": [
+   "Diabetes Mellitus, Type 2"
+  ]
+ },
+ "metoclopramide": {
+  "epc": [
+   "Dopamine-2 Receptor Antagonist"
+  ],
+  "treats": [
+   "Gastroesophageal Reflux",
+   "Gastroparesis",
+   "Postoperative Nausea and Vomiting"
+  ]
+ },
+ "metoprolol": {
+  "epc": [
+   "beta-Adrenergic Blocker"
+  ],
+  "treats": [
+   "Angina Pectoris",
+   "Atrial Fibrillation",
+   "Atrial Flutter",
+   "Heart Failure",
+   "Hypertension",
+   "Myocardial Infarction",
+   "Tachycardia, Supraventricular",
+   "Tachycardia, Ventricular",
+   "Ventricular Fibrillation"
+  ]
+ },
+ "metronidazole": {
+  "epc": [
+   "Nitroimidazole Antimicrobial"
+  ],
+  "treats": [
+   "Abscess",
+   "Amebiasis",
+   "Bacteroides Infections",
+   "Endocarditis, Bacterial",
+   "Enterocolitis, Pseudomembranous",
+   "Giardiasis",
+   "Helicobacter Infections",
+   "Meningitis, Bacterial",
+   "Rosacea",
+   "Sepsis",
+   "Surgical Wound Infection",
+   "Trichomonas Infections",
+   "Trichomonas Vaginitis",
+   "Vaginosis, Bacterial"
+  ]
+ },
+ "midazolam": {
+  "epc": [
+   "Benzodiazepine"
+  ],
+  "treats": [
+   "Anxiety Disorders",
+   "Psychomotor Agitation",
+   "Status Epilepticus"
+  ]
+ },
+ "moxifloxacin": {
+  "epc": [
+   "Fluoroquinolone Antibacterial"
+  ],
+  "treats": [
+   "Bacteroides Infections",
+   "Bronchitis",
+   "Cystitis",
+   "Escherichia coli Infections",
+   "Gonorrhea",
+   "Haemophilus Infections",
+   "Klebsiella Infections",
+   "Pneumonia, Bacterial",
+   "Proteus Infections",
+   "Pseudomonas Infections",
+   "Pyelonephritis",
+   "Salmonella Infections",
+   "Sinusitis",
+   "Staphylococcal Infections",
+   "Streptococcal Infections",
+   "Urinary Tract Infections"
+  ]
+ },
+ "mrod": {},
+ "mupirocin": {
+  "epc": [
+   "RNA Synthetase Inhibitor Antibacterial"
+  ],
+  "treats": [
+   "Impetigo"
+  ]
+ },
+ "nahco3": {},
+ "neb": {},
+ "neuroaid": {},
+ "nicardipine": {
+  "epc": [
+   "Dihydropyridine Calcium Channel Blocker"
+  ],
+  "treats": [
+   "Angina Pectoris, Variant",
+   "Angina, Stable",
+   "Hypertension"
+  ]
+ },
+ "nimodipine": {
+  "epc": [
+   "Dihydropyridine Calcium Channel Blocker"
+  ],
+  "treats": [
+   "Subarachnoid Hemorrhage"
+  ]
+ },
+ "nitroglycerin": {
+  "epc": [
+   "Nitrate Vasodilator"
+  ],
+  "treats": [
+   "Angina Pectoris",
+   "Eclampsia",
+   "Esophageal Spasm, Diffuse",
+   "Fissure in Ano",
+   "Heart Failure",
+   "Hypertension, Pulmonary",
+   "Intraoperative Complications",
+   "Myocardial Infarction"
+  ]
+ },
+ "norepinephrine": {
+  "epc": [
+   "Catecholamine"
+  ],
+  "treats": [
+   "Hypotension",
+   "Shock"
+  ]
+ },
+ "nsaids": {},
+ "octreotide": {
+  "epc": [
+   "Somatostatin Analog"
+  ],
+  "treats": [
+   "Acromegaly",
+   "Adenoma",
+   "Diarrhea",
+   "Pancreatic Neoplasms",
+   "Pituitary Neoplasms"
+  ]
+ },
+ "omega": {},
+ "omega-3-acid ethyl esters": {},
+ "omeprazole": {
+  "epc": [
+   "Proton Pump Inhibitor"
+  ],
+  "treats": [
+   "Duodenal Ulcer",
+   "Esophagitis",
+   "Gastroesophageal Reflux",
+   "Heartburn",
+   "Helicobacter Infections",
+   "Stomach Ulcer",
+   "Zollinger-Ellison Syndrome"
+  ]
+ },
+ "ondansetron": {
+  "epc": [
+   "Serotonin-3 Receptor Antagonist"
+  ],
+  "treats": [
+   "Alcoholism",
+   "Postoperative Nausea and Vomiting"
+  ]
+ },
+ "oxycodone": {
+  "epc": [
+   "Opioid Agonist"
+  ],
+  "treats": [
+   "Postoperative Pain"
+  ]
+ },
+ "pantoprazole": {
+  "epc": [
+   "Proton Pump Inhibitor"
+  ],
+  "treats": [
+   "Esophagitis",
+   "Gastroesophageal Reflux",
+   "Heartburn",
+   "Helicobacter Infections",
+   "Zollinger-Ellison Syndrome"
+  ]
+ },
+ "patch": {},
+ "phenylpropanolamine": {
+  "epc": [],
+  "treats": [
+   "Common Cold",
+   "Obesity",
+   "Rhinitis",
+   "Rhinitis, Allergic, Perennial",
+   "Rhinitis, Vasomotor",
+   "Urinary Incontinence"
+  ]
+ },
+ "phenylpropanolamine/acetaminophen": {
+  "epc": [],
+  "treats": [
+   "Common Cold",
+   "Fever",
+   "Obesity",
+   "Pain",
+   "Rhinitis",
+   "Rhinitis, Allergic, Perennial",
+   "Rhinitis, Vasomotor",
+   "Urinary Incontinence"
+  ]
+ },
+ "piperacillin": {
+  "epc": [
+   "Penicillin-class Antibacterial"
+  ],
+  "treats": [
+   "Escherichia coli Infections",
+   "Intraabdominal Infections",
+   "Pelvic Infection",
+   "Pneumonia",
+   "Proteus Infections",
+   "Pseudomonas Infections",
+   "Sepsis",
+   "Skin Diseases, Infectious",
+   "Soft Tissue Infections",
+   "Streptococcal Infections",
+   "Urinary Tract Infections"
+  ]
+ },
+ "piperacillin-tazobactam": {
+  "epc": [
+   "Penicillin-class Antibacterial",
+   "beta Lactamase Inhibitor"
+  ],
+  "treats": [
+   "Escherichia coli Infections",
+   "Intraabdominal Infections",
+   "Pelvic Infection",
+   "Pneumonia",
+   "Proteus Infections",
+   "Pseudomonas Infections",
+   "Sepsis",
+   "Skin Diseases, Infectious",
+   "Soft Tissue Infections",
+   "Streptococcal Infections",
+   "Urinary Tract Infections"
+  ]
+ },
+ "piperacillin/tazobactam": {
+  "epc": [
+   "Penicillin-class Antibacterial",
+   "beta Lactamase Inhibitor"
+  ],
+  "treats": [
+   "Escherichia coli Infections",
+   "Intraabdominal Infections",
+   "Pelvic Infection",
+   "Pneumonia",
+   "Proteus Infections",
+   "Pseudomonas Infections",
+   "Sepsis",
+   "Skin Diseases, Infectious",
+   "Soft Tissue Infections",
+   "Streptococcal Infections",
+   "Urinary Tract Infections"
+  ]
+ },
+ "plain": {},
+ "potassium chloride": {
+  "epc": [],
+  "treats": [
+   "Hypokalemia"
+  ]
+ },
+ "pregabalin": {
+  "epc": [],
+  "treats": [
+   "Fibromyalgia",
+   "Neuralgia, Postherpetic",
+   "Seizures",
+   "Spinal Cord Injuries"
+  ]
+ },
+ "pregaballin": {},
+ "pyrazinamide": {
+  "epc": [
+   "Antimycobacterial"
+  ],
+  "treats": [
+   "Tuberculosis"
+  ]
+ },
+ "quetiapine": {
+  "epc": [
+   "Atypical Antipsychotic"
+  ],
+  "treats": [
+   "Autistic Disorder",
+   "Bipolar Disorder",
+   "Major Depressive Disorder",
+   "Psychotic Disorders",
+   "Schizophrenia"
+  ]
+ },
+ "ranitidine": {
+  "epc": [
+   "Histamine-2 Receptor Antagonist"
+  ],
+  "treats": [
+   "Duodenal Ulcer",
+   "Esophagitis, Peptic",
+   "Gastroesophageal Reflux",
+   "Gastrointestinal Hemorrhage",
+   "Stomach Ulcer",
+   "Zollinger-Ellison Syndrome"
+  ]
+ },
+ "ranolazine": {
+  "epc": [
+   "Anti-anginal"
+  ],
+  "treats": [
+   "Angina Pectoris"
+  ]
+ },
+ "rebamipide": {},
+ "rifampin": {
+  "epc": [
+   "Rifamycin Antibacterial"
+  ],
+  "treats": [
+   "AIDS-Related Opportunistic Infections",
+   "Brucellosis",
+   "Haemophilus Infections",
+   "Legionnaires' Disease",
+   "Leprosy",
+   "Meningitis, Bacterial",
+   "Meningitis, Meningococcal",
+   "Staphylococcal Infections",
+   "Tuberculosis"
+  ]
+ },
+ "risperidone": {
+  "epc": [
+   "Atypical Antipsychotic"
+  ],
+  "treats": [
+   "Autistic Disorder",
+   "Bipolar Disorder",
+   "Dementia",
+   "Schizophrenia",
+   "Tourette Syndrome"
+  ]
+ },
+ "rosuvastatin": {
+  "epc": [
+   "HMG-CoA Reductase Inhibitor"
+  ],
+  "treats": [
+   "Coronary Artery Disease",
+   "Hypercholesterolemia",
+   "Hyperlipoproteinemias",
+   "Hypertriglyceridemia"
+  ]
+ },
+ "sacubitril": {
+  "epc": [],
+  "treats": [
+   "Heart Failure"
+  ]
+ },
+ "sacubitril/valsartan": {
+  "epc": [
+   "Angiotensin 2 Receptor Blocker"
+  ],
+  "treats": [
+   "Diabetic Nephropathies",
+   "Heart Failure",
+   "Hypertension",
+   "Ventricular Dysfunction, Left"
+  ]
+ },
+ "scopolamine": {
+  "epc": [
+   "Anticholinergic"
+  ],
+  "treats": [
+   "Colonic Diseases",
+   "Diverticulitis",
+   "Dysentery",
+   "Facial Paralysis",
+   "Iridocyclitis",
+   "Motion Sickness",
+   "Nausea",
+   "Parkinson Disease, Postencephalitic",
+   "Rhinitis, Vasomotor",
+   "Vomiting"
+  ]
+ },
+ "secure": {},
+ "senokot": {
+  "epc": [],
+  "treats": [
+   "Colic",
+   "Constipation"
+  ]
+ },
+ "silver sulfadiazine": {
+  "epc": [
+   "Sulfonamide Antibacterial"
+  ],
+  "treats": [
+   "Wound Infection"
+  ]
+ },
+ "sodium bicarbonate": {
+  "epc": [],
+  "treats": [
+   "Acidosis, Renal Tubular",
+   "Drug Overdose",
+   "Drug-Related Side Effects and Adverse Reactions",
+   "Dyspepsia",
+   "Gastroesophageal Reflux",
+   "Heart Arrest",
+   "Heartburn",
+   "Hyperkalemia"
+  ]
+ },
+ "solution": {},
+ "spironolactone": {
+  "epc": [
+   "Aldosterone Antagonist"
+  ],
+  "treats": [
+   "Ascites",
+   "Edema",
+   "Heart Failure",
+   "Hirsutism",
+   "Hyperaldosteronism",
+   "Hypertension",
+   "Hypokalemia"
+  ]
+ },
+ "start": {},
+ "sucrose": {},
+ "sulbactam": {
+  "epc": [
+   "beta Lactamase Inhibitor"
+  ],
+  "treats": [
+   "Acinetobacter Infections",
+   "Escherichia coli Infections",
+   "Intraabdominal Infections",
+   "Klebsiella Infections",
+   "Proteus Infections",
+   "Skin Diseases, Bacterial",
+   "Staphylococcal Infections"
+  ]
+ },
+ "sulfate": {},
+ "suppository": {},
+ "tazobactam": {
+  "epc": [
+   "beta Lactamase Inhibitor"
+  ],
+  "treats": []
+ },
+ "telmisartan": {
+  "epc": [
+   "Angiotensin 2 Receptor Blocker"
+  ],
+  "treats": [
+   "Diabetic Nephropathies",
+   "Heart Failure",
+   "Hypertension",
+   "Ventricular Dysfunction, Left"
+  ]
+ },
+ "than": {},
+ "then": {},
+ "tigecycline": {
+  "epc": [
+   "Tetracycline-class Antibacterial"
+  ],
+  "treats": [
+   "Bacteremia",
+   "Bacteroides Infections",
+   "Clostridium Infections",
+   "Escherichia coli Infections",
+   "Haemophilus Infections",
+   "Intraabdominal Infections",
+   "Klebsiella Infections",
+   "Legionellosis",
+   "Pneumonia, Bacterial",
+   "Skin Diseases, Bacterial",
+   "Staphylococcal Infections",
+   "Streptococcal Infections"
+  ]
+ },
+ "tmz": {},
+ "totilac": {},
+ "tracheostomy": {},
+ "tramadol": {
+  "epc": [
+   "Opioid Agonist"
+  ],
+  "treats": [
+   "Pain"
+  ]
+ },
+ "tranexamic acid": {
+  "epc": [
+   "Antifibrinolytic Agent"
+  ],
+  "treats": [
+   "Blood Coagulation Disorders, Inherited",
+   "Oral Hemorrhage",
+   "Subarachnoid Hemorrhage"
+  ]
+ },
+ "transfuse": {},
+ "transmetil": {},
+ "trimetazidine": {},
+ "typed": {},
+ "udca": {},
+ "ursodiol": {
+  "epc": [
+   "Bile Acid"
+  ],
+  "treats": [
+   "Cholelithiasis",
+   "Liver Cirrhosis, Biliary"
+  ]
+ },
+ "valsartan": {
+  "epc": [
+   "Angiotensin 2 Receptor Blocker"
+  ],
+  "treats": [
+   "Diabetic Nephropathies",
+   "Heart Failure",
+   "Hypertension",
+   "Ventricular Dysfunction, Left"
+  ]
+ },
+ "vancomycin": {
+  "epc": [
+   "Glycopeptide Antibacterial"
+  ],
+  "treats": [
+   "Diarrhea",
+   "Endocarditis, Bacterial",
+   "Enterocolitis, Pseudomembranous",
+   "Meningitis, Pneumococcal",
+   "Neutropenia",
+   "Postoperative Complications",
+   "Staphylococcal Infections"
+  ]
+ },
+ "vial": {}
+}
