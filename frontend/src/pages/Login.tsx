@@ -306,7 +306,6 @@ export function Login() {
           </form>
         )}
 
-        {/* Footer / Developed by */}
         <div className="auth-footer">
           <span className="auth-footer-text">Developed by:</span>
           <img src={stiersImg} alt="S-TIERS" className="auth-footer-logo" />

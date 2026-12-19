@@ -17,6 +17,7 @@
   --dashboard-page: var(--c4w-color-background, #f8fafc);
   --dashboard-radius: var(--c4w-radius-control, 8px);
   --dashboard-shadow: var(--c4w-shadow-card, 0 10px 28px rgba(15, 23, 42, 0.08));
+  --page-footer-height: 2.25rem;
 }
 
 body {
@@ -519,6 +520,20 @@ td {
 
 .auth-submit { margin-top: 10px; width: 100%; }
 
+.page-footer {
+  min-height: var(--page-footer-height);
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 6px 16px;
+  color: var(--dashboard-muted);
+  font-size: 12px;
+  font-weight: 500;
+  text-align: center;
+}
+.auth-card > .page-footer { margin-top: 24px; padding: 0; }
 .auth-footer { margin-top: 36px; display: flex; align-items: center; justify-content: center; gap: 8px; }
 .auth-footer-text { font-size: 12px; color: var(--dashboard-muted); font-weight: 500; }
 .auth-footer-logo { height: 60px; object-fit: contain; }
@@ -598,6 +613,28 @@ td {
   .ui-layout__main {
     padding: 1.25rem;
   }
+}
+
+/* Physician Manage uses the available viewport height for its resizable panels. */
+.physician-manage-layout .ui-layout__content {
+  height: 100dvh;
+  min-height: 38rem;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+}
+
+.physician-manage-layout .ui-layout__header {
+  padding-block: 0.5rem;
+}
+
+.physician-manage-layout .ui-layout__main {
+  min-height: 0;
+  padding-block: 0.75rem;
+}
+
+.physician-manage-layout .page-footer {
+  min-height: 1.75rem;
+  padding-block: 0.25rem;
 }
 
 /* ---------- Resizable split panels ---------- */
@@ -2680,7 +2717,7 @@ td {
 }
 
 /* ===== Fallback app shell (AppLayout) ===== */
-.app-fallback-shell { min-height: 100vh; background: var(--dashboard-surface-muted); }
+.app-fallback-shell { min-height: 100vh; display: flex; flex-direction: column; background: var(--dashboard-surface-muted); }
 .app-fallback-header {
   display: flex; justify-content: space-between; align-items: center; padding: 14px 24px;
   background: var(--dashboard-ink); color: #fff;
@@ -2695,4 +2732,4 @@ td {
   font-family: var(--dashboard-font-stack); transition: background-color var(--dashboard-motion);
 }
 .app-fallback-logout:hover { background: rgba(255,255,255,0.2); }
-.app-fallback-main { padding: 24px; }
+.app-fallback-main { flex: 1; padding: 24px; }

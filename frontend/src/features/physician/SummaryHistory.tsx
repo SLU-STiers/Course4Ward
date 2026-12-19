@@ -9,7 +9,7 @@ import { useEffect, useState } from "react";
 import { courseInWardApi } from "../../services/domainApi";
 import { InfoTooltip, Modal, SearchField } from "../../components/ui";
 import type { CourseInWard, SummaryStatus, SummaryVersion } from "../../types";
-import { AiActionButton } from "../../components/ai/AiSummaryCard";
+import { AiActionButton, AiSummaryDisclaimer } from "../../components/ai/AiSummaryCard";
 import {
   CompositionPanel,
   HighlightedSummary,
@@ -210,6 +210,7 @@ export function SummaryHistory({
           placeholder="Search the summary text..."
           ariaLabel="Search the summary versions"
         />
+        <AiSummaryDisclaimer text="AI-generated summaries, including earlier versions, can be inaccurate or incomplete. Always verify against the patient's chart and orders before switching versions or approving." />
       </div>
       <div style={manage.historySplit}>
         <div style={manage.historyList}>

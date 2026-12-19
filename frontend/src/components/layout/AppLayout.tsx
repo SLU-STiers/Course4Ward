@@ -4,6 +4,7 @@ import { useAuthStore } from '../../store/authStore';
 import { PATH_ROLE } from '../../routes/roleRoutes';
 import { useIdleLogout } from '../../hooks/useIdleLogout';
 import { signOut } from '../../services/signOut';
+import { PageFooter } from './PageFooter';
 
 const KNOWN_SHELL_PATHS = ['/physician', '/nurse', '/claims', '/admin'];
 
@@ -69,6 +70,7 @@ export function AppLayout() {
       <main className="app-fallback-main">
         <Outlet />
       </main>
+      <PageFooter />
     </div>
   );
 }

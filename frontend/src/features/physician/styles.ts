@@ -302,11 +302,8 @@ export const overview: Record<string, CSSProperties> = {
 
 export const manage: Record<string, CSSProperties> = {
   layout: {
-    // Bounds the whole view to the space under the sticky header so the panels
-    // scroll internally and the AI summary + add-order controls stay on screen
-    // without any page scrolling. The two columns are user-resizable, so this
-    // only sets the height — the column widths are owned by the panel Group.
-    height: "calc(100dvh - 9.5rem)",
+    // Fill the space allocated by the Manage shell so the panels scroll internally.
+    height: "100%",
     minHeight: 480,
   },
   /** A resizable panel's content box; fills whichever panel wraps it. */

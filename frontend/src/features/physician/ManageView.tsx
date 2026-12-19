@@ -911,7 +911,7 @@ export function ManageView({
                       onClick={() => openPatient(p.id)}
                       style={{
                         ...patientTableStyles.tr,
-                        backgroundColor: active ? "#f1f5f9" : "transparent",
+                        backgroundColor: active ? "#cbd5e1" : "transparent",
                         cursor: "pointer",
                       }}
                     >

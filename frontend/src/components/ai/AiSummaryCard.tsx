@@ -168,6 +168,10 @@ const styles: Record<string, CSSProperties> = {
 export const AI_SUMMARY_DISCLAIMER =
   "AI-generated summaries can be inaccurate or incomplete. Always verify against the patient's chart and orders before approving.";
 
+export function AiSummaryDisclaimer({ text = AI_SUMMARY_DISCLAIMER }: { text?: string }) {
+  return <p role="note" style={styles.disclaimer}>{text}</p>;
+}
+
 export interface AiSummaryCardProps {
   /** Badge text, e.g. "AI Draft ready" / "No summary yet". */
   badgeLabel?: string;
@@ -272,9 +276,7 @@ export function AiSummaryCard({
           ))}
         {actions ? <div style={styles.actions}>{actions}</div> : null}
         {disclaimer ? (
-          <p role="note" style={styles.disclaimer}>
-            {typeof disclaimer === 'string' ? disclaimer : AI_SUMMARY_DISCLAIMER}
-          </p>
+          <AiSummaryDisclaimer text={typeof disclaimer === 'string' ? disclaimer : undefined} />
         ) : null}
       </div>
     </section>

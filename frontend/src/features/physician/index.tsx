@@ -57,6 +57,7 @@ export function PhysicianDashboard() {
 
   return (
     <Layout
+      className={activeTab === "manage" ? "physician-manage-layout" : undefined}
       navbarProps={{
         ariaLabel: "Physician navigation",
         activeId: activeTab,

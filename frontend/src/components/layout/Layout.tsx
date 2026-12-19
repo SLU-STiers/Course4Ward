@@ -1,6 +1,7 @@
 import { useState, type ReactNode } from 'react';
 import { CollapsibleSidebar } from './CollapsibleSidebar';
 import { NavItem } from './NavItem';
+import { PageFooter } from './PageFooter';
 import { layout } from '../../theme/tokens';
 
 export interface NavbarItemConfig {
@@ -70,6 +71,7 @@ export function Layout({ navbarProps, header, children, className }: LayoutProps
       >
         {header ? <div className="ui-layout__header">{header}</div> : null}
         <main className="ui-layout__main">{children}</main>
+        <PageFooter />
       </div>
     </div>
   );

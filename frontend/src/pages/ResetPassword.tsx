@@ -6,6 +6,7 @@ import { useAuthStore } from '../store/authStore';
 import { signOut } from '../services/signOut';
 import { ROLE_PATH } from '../routes/roleRoutes';
 import { ActionButton } from '../components/ui/DashboardUi';
+import { PageFooter } from '../components/layout/PageFooter';
 import { apiErrorMessage } from '../lib/apiError';
 import { PASSWORD_RULE_HINT, passwordProblem } from '../lib/passwordPolicy';
 
@@ -111,6 +112,7 @@ export function ResetPassword() {
         <ActionButton className="auth-submit" type="submit" loading={saving}>
           {saving ? 'Updating...' : 'Update password'}
         </ActionButton>
+        <PageFooter />
       </form>
     </main>
   );
