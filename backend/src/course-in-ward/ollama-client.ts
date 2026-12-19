@@ -65,7 +65,9 @@ export class OllamaClient {
   constructor(baseUrl = process.env.AI_SERVICE_URL ?? 'http://localhost:8000') {
     this.http = axios.create({
       baseURL: baseUrl.replace(/\/$/, ''),
-      timeout: 150000,
+      // Above the AI service's own OLLAMA_TIMEOUT (300 s), so its error message
+      // reaches the physician instead of a bare backend timeout.
+      timeout: Number(process.env.AI_SERVICE_TIMEOUT_MS) || 330000,
     });
   }
 

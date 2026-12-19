@@ -36,6 +36,10 @@ ModelVariant = Literal["standard", "fine_tuned"]
 MODELS = {"standard": MODEL, "fine_tuned": FINE_TUNED_MODEL}
 # Context window per request; overrides the Modelfile's num_ctx.
 NUM_CTX = int(os.getenv("NUM_CTX", "16384"))
+# Seconds to wait for Ollama. The first request after the model has been idle
+# also loads it (over 2 minutes on a 4 GB GPU), so keep this well above that.
+# The backend's AI_SERVICE_TIMEOUT_MS must stay above it.
+OLLAMA_TIMEOUT = int(os.getenv("OLLAMA_TIMEOUT", "300"))
 
 
 def _ollama_model_names() -> set[str]:
@@ -327,14 +331,14 @@ def generate_summary(
 
     start_time = time.time()
     try:
-        response = requests.post(OLLAMA_CHAT_URL, json=payload, timeout=120)
+        response = requests.post(OLLAMA_CHAT_URL, json=payload, timeout=OLLAMA_TIMEOUT)
     except requests.exceptions.ConnectionError as e:
         print(f"Request error: {e}")
         return None, time.time() - start_time, (
             f"Cannot reach Ollama at {OLLAMA_CHAT_URL}. Make sure Ollama is running."
         )
     except requests.exceptions.Timeout:
-        return None, time.time() - start_time, "Ollama did not respond within 120 seconds."
+        return None, time.time() - start_time, f"Ollama did not respond within {OLLAMA_TIMEOUT} seconds."
     except requests.exceptions.RequestException as e:
         print(f"Request error: {e}")
         return None, time.time() - start_time, f"Request to Ollama failed: {e}"
